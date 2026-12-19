@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>斌哥笔记 · 12 个沟通场景</title>
+<meta name="description" content="恋爱与日常社交的 12 个沟通场景，附对话示范、练习步骤、可编辑的提问和技能包。">
+<meta name="theme-color" content="#f8f9fc"><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM4IDM4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByeD0iMTEiIGZpbGw9IiMzNDVlZGMiLz48cGF0aCBkPSJNOCAxMHEwLTIgMi0yaDE4cTIgMCAyIDJ2MTNxMCAyLTIgMkgxOGwtNyA1IDEtNWgtMnEtMiAwLTItMloiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTMgMTRoMTJtLTEyIDVoOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzQ1ZWRjIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjkiIGN5PSIyNiIgcj0iNS41IiBmaWxsPSIjZmZjYjU1Ii8+PC9zdmc+">
+<style>*{box-sizing:border-box}
+:root{--paper:#f8f9fc;--ink:#182b47;--blue:#325dd8;--soft:#596981;--edge:#dfe5ef;--head:72px;font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;color:var(--ink);background:var(--paper);scroll-padding-top:calc(var(--head) + 26px)}
+body,h1,h2,h3,p{margin:0}body{line-height:1.72;-webkit-font-smoothing:antialiased}
+button,input,textarea{color:inherit;font:inherit}button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}button{border:0;background:none;padding:0}a{color:inherit;text-decoration:none}a,button{transition:background-color .15s,color .15s,border-color .15s,transform .2s,box-shadow .2s}
+:focus-visible{outline:3px solid #5185fa;outline-offset:4px}
+[hidden],.view:not(.active){display:none!important}
+.ico{display:inline-block;flex:none;width:1.22em;height:1.22em;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.shell{width:min(1160px,91%);margin:0 auto}
+header{position:sticky;top:0;z-index:3;background:#fffffffa;border-bottom:1px solid var(--edge)}
+.head,.brand,.tabs,.primary,.tools,.filters,.search,.eyebrow,.tile-top,.tile-end,.breadcrumb,.breadcrumb>*,.title-area,.actions,.options,footer,footer button,.also a,.editor h2{display:flex;align-items:center}
+.head{height:var(--head);justify-content:space-between;gap:25px}
+.brand{gap:11px;font-size:22px;font-weight:800;letter-spacing:.05em}
+.tabs{height:100%;gap:clamp(24px,3vw,45px);font-weight:500;color:#53617a;font-size:15px}
+.tabs a{height:100%;display:grid;align-content:center;position:relative}
+.tabs a[aria-current],.tabs a:hover,.actions button:hover,.breadcrumb>*:hover,footer :is(a,button):hover,.also a:hover,.toc a:hover{color:var(--blue)}
+.tabs a[aria-current]{font-weight:700}
+.tabs a[aria-current]:after{content:"";position:absolute;bottom:0;left:5%;width:90%;height:3px;background:var(--blue);border-radius:4px 4px 0 0}
+.primary{border-radius:10px;background:var(--blue);color:#fff;gap:8px;justify-content:center;font-size:14px;font-weight:600;padding:10px 18px}
+.primary:hover{background:#214ac4;box-shadow:0 4px 10px #2440ab1a;transform:translateY(-1px)}
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;margin:32px 0;background:linear-gradient(110deg,#ebf1ff 15%,#e2ecff);border:1px solid #d9e5fd;border-radius:24px;padding:clamp(28px,3.25vw,47px) 4.4%;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(#6a8dcc38 1px,transparent 1px) right top/16px 16px;mask-image:linear-gradient(95deg,transparent 50%,black)}
+.cover{position:absolute;z-index:-1;width:42%;right:2.6%;bottom:5%;max-height:91%}
+.hero-copy{width:56%}
+.eyebrow{font-size:14px;letter-spacing:.1em;font-weight:650;color:#2b57be;gap:9px}
+.bar{height:3px;width:24px;border-radius:2px;background:#4574ed}
+.hero h1{font-size:clamp(34px,4.2vw,57px);font-weight:850;letter-spacing:.025em;line-height:1.33;margin:6px 0 12px;white-space:nowrap}
+.hero h1 span{position:relative;display:inline-block;color:var(--blue)}
+.hero h1 svg{position:absolute;width:103%;height:22%;left:-1%;bottom:-4%;z-index:-1}
+.hero-copy>p{color:#485c7b;font-size:clamp(14px,1.25vw,16px);text-wrap:pretty}
+.search{gap:12px;padding:0 16px;height:52px;width:min(500px,98%);margin-top:24px;background:#fff;border:1px solid #d3def2;border-radius:13px;color:#537098;box-shadow:0 4px 10px #3359970a}
+.search>.ico{width:21px;height:21px}.search:focus-within{border-color:#608bee;box-shadow:0 0 0 3px #4775ef19}
+.search input{flex:1;width:0;background:none;padding:0;border:0;outline:none;font-size:15px;color:var(--ink);appearance:none}
+.search input::placeholder{color:#77869c}.search input::-webkit-search-cancel-button{display:none}
+.search button{display:grid;place-items:center}
+kbd{display:grid;place-items:center;font:14px system-ui;background:#f7f9fc;border:1px solid #e0e5ef;border-radius:5px;width:23px;height:24px;color:#8795ac}
+.tools{justify-content:space-between;gap:8px;margin-bottom:21px}.filters{gap:9px;flex-wrap:wrap}
+.filters button,.options button{font-size:14px;padding:8px 18px;border:1px solid var(--edge);border-radius:30px;background:white;color:#43536c;white-space:nowrap;font-weight:500}
+.filters button:hover,.options button:hover{border-color:#96b3fe}
+.filters [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#count,.muted{font-size:14px;color:var(--soft);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g0{--tint:#eaf0ff;--fg:#325abf}.g1{--tint:#fff0e7;--fg:#a7451e}.g2{--tint:#e0f6ef;--fg:#14715e}.g3{--tint:#f1ebff;--fg:#6642b2}
+.tile,.block,.reader .term-item,.limit-item,.toc{background:white;border-radius:18px;border:1px solid var(--edge);box-shadow:0 2px 5px #253b6204}
+.tile{display:flex;flex-direction:column;padding:21px 25px 23px}
+.tile-top,.tile-end{justify-content:space-between}.tile-top{align-items:flex-start}
+.tile-top .scene-icon{width:58px;height:58px;margin-left:-3px}
+.number{font:600 15px/1.7 ui-monospace,Consolas,monospace;letter-spacing:.06em;color:#8494aa}
+.tile h2{font-size:21px;line-height:1.5;margin:11px 0 4px;letter-spacing:.02em}
+.tile p{font-size:15px;color:var(--soft);margin-bottom:22px}
+.tile-end{margin-top:auto}.tag{font-size:12px;line-height:1.6;font-weight:550;color:var(--fg);background:var(--tint);padding:4px 11px;border-radius:7px}
+.tile-end .ico{color:#536985;width:21px;height:21px;transition:transform .2s}
+.tile:hover,.tile:focus-visible{border-color:#abc0fb;transform:translateY(-3px);box-shadow:0 10px 24px #2948790e}
+.tile:hover .ico{color:var(--blue);transform:translateX(3px)}
+#empty{text-align:center;padding:44px 0 85px}#empty p{margin:10px 0 18px;color:var(--soft)}#empty button{margin:auto}
+footer.shell{font-size:13px;color:var(--soft);gap:24px;margin-top:56px;padding:25px 0 38px;border-top:1px solid var(--edge);flex-wrap:wrap}
+footer span{margin-right:auto;font-weight:600}footer button{gap:6px}
+.breadcrumb{justify-content:space-between;margin:27px 0 23px;color:#52647f;font-size:14px}
+.breadcrumb>*{gap:7px}.title-area{justify-content:space-between;border-radius:20px;background:var(--tint);padding:32px 4%;gap:25px;margin-bottom:24px}
+.title-area .scene-icon{flex:none;width:116px;height:116px}.title-area h1,.reader h1{font-size:clamp(26px,3.2vw,39px);line-height:1.4;letter-spacing:.01em;margin:8px 0 11px;text-wrap:balance}
+.title-area .eyebrow{color:var(--fg)}.title-area p{color:#495972}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,34%);gap:24px;align-items:start}
+.block{padding:clamp(22px,2.35vw,32px);margin:0 0 21px}
+.block h2,.reader h2{font-size:22px;line-height:1.45;margin:0 0 17px}
+.said{padding:14px 19px;border-radius:3px 15px 15px 15px;background:var(--tint);margin:0 0 18px}
+.response,.reader p,.lesson li,.lesson details p{color:#3d4c64;line-height:1.98;white-space:pre-line;overflow-wrap:anywhere}
+.lesson ol{padding:0;counter-reset:step;list-style:none;margin:0}
+.lesson li+li{margin-top:14px}.steps li{position:relative;padding-left:42px}
+.steps li:before{position:absolute;left:0;top:2px;counter-increment:step;content:counter(step);background:var(--tint);font-weight:700;color:var(--fg);border-radius:50%;width:28px;height:28px;text-align:center;font-size:14px}
+.caution ul{margin:0;padding-left:1.3em}.caution li::marker{color:var(--fg)}
+details{border-top:1px solid var(--edge);padding-top:16px;margin-top:19px;font-size:15px}
+summary{cursor:pointer;color:var(--blue);font-weight:600}
+details p{margin:16px 0 8px}.muted{white-space:normal}
+aside{position:sticky;top:calc(var(--head) + 20px)}
+.editor{padding:24px}.editor h2{font-size:20px;gap:8px;margin-bottom:8px}
+.editor h2 svg{color:var(--blue)}
+.editor>p,.editor small,.also{font-size:14px;color:var(--soft)}
+.options{gap:6px;flex-wrap:wrap;margin:18px 0 12px}
+.options button{padding:5px 9px;font-size:13px;border-radius:8px}
+.options [aria-pressed=true]{color:var(--blue);background:#edf3ff;border-color:#abc2ff}
+textarea{width:100%;display:block;background:#fbfcff;font-size:15px;line-height:1.85;border-radius:11px;border:1px solid #ccd7e9;padding:12px;resize:vertical;min-height:128px}
+.editor .primary{margin:15px 0 12px;width:100%;font-size:15px}.actions{justify-content:space-between;color:var(--soft);font-size:14px}.actions .plain{color:var(--blue)}
+.editor small{display:block;font-size:12px;border-top:1px solid var(--edge);padding-top:14px;margin-top:17px}
+.also{padding:0 14px}.also a{justify-content:space-between;padding:10px 0;color:var(--ink);border-bottom:1px solid var(--edge)}
+#msg{position:fixed;bottom:28px;left:50%;color:white;background:var(--ink);transform:translate(-50%,10px);padding:11px 18px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none;max-width:90%;width:max-content;z-index:6}
+#msg.on{transform:translate(-50%,0);opacity:1}
+dialog{width:min(520px,93%);color:var(--ink);border:0;border-radius:16px;padding:24px}dialog textarea{margin:16px 0}dialog::backdrop{background:#12244177}
+.reader{max-width:960px;margin:0 auto;padding-top:45px}.reader .reader-lead{font-size:17px;color:#526784;margin-bottom:32px}
+#digest,.limit-list,#limits{max-width:800px;margin:0 auto}#digest{font-size:17px}
+.reader p{margin:0 0 18px}.toc{padding:24px 28px;margin:30px auto}
+.toc ul{list-style:none;padding:0;margin:0;display:grid;gap:7px 20px;font-size:15px;color:#405679}
+.toc a{display:block}.reader-link{display:inline-block;color:var(--blue);font-weight:600;font-size:15px}
+.reader-link:hover{text-decoration:underline}
+.reader>h2{margin-top:50px;padding-top:29px;border-top:1px solid var(--edge);font-size:26px}
+.reader h3{font-size:20px;margin:28px 0 12px}
+.term-list,.limit-list{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.limit-list{grid-template-columns:1fr}
+.term-item,.limit-item{padding:28px;display:flex;flex-direction:column}
+.reader small{color:#606f89;margin-bottom:8px;font-size:13px}.reader .reader-tip{background:#eef3ff;border-radius:10px;padding:12px 16px;font-size:15px}
+.reader-tip strong{color:#3155ac}.reader div>.reader-link{align-self:flex-start;margin-top:auto}
+.limit-item .reader-tip{background:#e9f7f3}.limit-item .reader-tip strong{color:#156249}
+@media(max-width:1030px){
+.shell{width:93%}.tile{padding:18px 20px}.grid,.layout{gap:15px}.filters button{font-size:13px;padding:7px 13px}.tabs{gap:23px}.tile p{font-size:14px}
+.hero-copy{width:60%}.cover{width:39%;right:1%}.editor{padding:19px}
+}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr 1fr}.shell{width:92%}.head{gap:16px}.brand{font-size:19px;gap:7px}.brand svg{width:32px}.tabs{gap:18px;font-size:14px}.download{padding:9px 12px;font-size:13px}.layout{display:flex;flex-direction:column;gap:0}.layout>*{width:100%}aside{position:static}
+.lesson{display:contents}.lesson .block:first-child{order:0}aside{display:contents}.editor{order:1}.steps{order:2}.caution{order:3}.also{order:4}
+#count{display:none}.search{gap:8px;padding:0 12px}.search input{font-size:14px}.hero-copy>p{max-width:340px}.hero{margin:23px 0}.search{margin-top:17px}kbd{display:none}
+}
+@media(max-width:700px){
+:root{--head:104px}
+.head{display:grid;grid-template-columns:1fr auto;grid-template-rows:60px 44px;gap:0}
+.tabs{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:0}.tabs a{padding:0 3px}.tabs a[aria-current]:after{height:2px}
+.brand{font-size:18px}.download{height:35px;padding:6px 11px;border-radius:8px}
+.hero{margin:18px 0;padding:24px 20px 20px;border-radius:18px}.hero-copy{width:100%}.eyebrow{font-size:12px}
+.hero h1{font-size:clamp(26px,5.75vw,36px);margin:9px 0 11px}.hero-copy>p{font-size:14px;width:66%;line-height:1.6}
+.cover{width:36%;right:0;bottom:35%}
+.search{width:100%;height:46px;border-radius:10px}.search input{font-size:14px}
+.filters{gap:7px;flex-wrap:wrap}.filters button{padding:6px 11px;font-size:13px}.tools{margin-bottom:16px}.grid{gap:12px}
+.tile{padding:16px}.tile h2{font-size:18px}.tile-top .scene-icon{width:49px;height:49px}
+.tile p{line-height:1.6;margin-bottom:14px}.tag{font-size:11px;padding:3px 7px}.tile-end .ico{width:17px}
+footer.shell{gap:10px 14px;margin-top:35px;font-size:12px;padding:18px 0 26px}footer span{width:100%}footer button{margin-left:auto}
+.breadcrumb{margin:16px 1px}.title-area{padding:21px;margin-bottom:15px;display:block;position:relative}
+.title-area .scene-icon{width:41px;height:41px;position:absolute;top:9px;right:15px}.title-area h1{margin-top:19px;font-size:24px}.title-area p{font-size:15px}
+.block,.term-item,.limit-item,.toc{padding:20px;margin-bottom:15px;border-radius:15px}
+.term-list,.limit-list{grid-template-columns:1fr;gap:0}
+.block h2,.reader h2{font-size:20px}.lesson,.reader,#digest,.reader .reader-lead{font-size:16px}
+.reader{padding-top:21px}.reader h3{font-size:18px}.reader>h2{margin-top:28px;padding-top:22px}
+}
+@media(max-width:510px){
+.cover{width:34%;bottom:37%;right:1%}
+.hero-copy>p{width:69%;font-size:13px}.hero{padding:20px 16px 16px}
+.grid{grid-template-columns:1fr}
+.tile{display:grid;grid-template-columns:58px minmax(0,1fr) 18px;grid-template-rows:auto auto;align-items:center;gap:3px 8px;padding:18px 14px;border-radius:15px}
+.tile-top{grid-row:1/3;justify-content:center}.number,.tile-end .tag{display:none}
+.tile h2,.tile p{margin:0;grid-column:2}.tile p{font-size:13px}.tile-end{grid-column:3;grid-row:1/3;margin:auto}
+.search input{font-size:13px}.filters button{font-size:12px;padding:6px 10px}
+}
+@media(max-width:380px){.hero h1{font-size:23px}.hero-copy>p{font-size:12px}.cover{width:32%}.search input{font-size:12px}.tile{grid-template-columns:45px minmax(0,1fr) 15px;padding:14px 10px}.tile .scene-icon{width:43px}.tabs{font-size:13px}}
+@media(max-height:740px){aside{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="shell head">
+<a href="#scenes" class="brand"><svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="11" fill="#345edc"/><path d="M8 10q0-2 2-2h18q2 0 2 2v13q0 2-2 2H18l-7 5 1-5h-2q-2 0-2-2Z" fill="#fff"/><path d="M13 14h12m-12 5h8" fill="none" stroke="#345edc" stroke-width="2.5" stroke-linecap="round"/><circle cx="29" cy="26" r="5.5" fill="#ffcb55"/></svg>斌哥笔记</a>
+<nav class="tabs" aria-label="主导航"><a href="#scenes" aria-current="page">场景练习</a><a href="#digest">课程精读</a><a href="#terms">术语速查</a><a href="#limits">观点辨析</a></nav>
+<a class="primary download" href="data:application/zip;base64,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" download="斌哥笔记-12个沟通技能-网页精简版.zip" title="下载含 12 个技能和使用说明的 ZIP"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>下载技能包</a>
+</div></header>
+<main class="shell">
+<section id="scenes" class="view active">
+<div class="hero"><div class="hero-copy"><div class="eyebrow"><span class="bar"></span>恋爱与日常社交</div>
+<h1>这次，我想<span>怎么说<svg viewBox="0 0 190 16" preserveAspectRatio="none" aria-hidden="true"><path d="M5 12Q70 0 183 7" stroke="#ffc64a" fill="none" stroke-width="8" stroke-linecap="round"/></svg></span>？</h1>
+<p>从 12 个常见场景里选一个，看看别人怎么说，再练习自己的表达。</p>
+<div class="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></svg><input id="q" aria-label="搜索沟通场景" type="search" autocapitalize="off" autocomplete="off" placeholder="搜索场景，比如「不回消息」「拒绝」「约会」"><button type="button" id="clear" aria-label="清除搜索" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button><kbd>/</kbd></div>
+</div><svg class="cover" viewBox="0 0 492 266" fill="none" stroke="#182b47" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path stroke="none" fill="#cfddfa" d="M65 198C64 124 121 58 218 63c100-17 205 28 204 135-2 31-28 44-62 44H135c-49 0-70-18-70-44Z"/>
+<path d="M100 241c9-6 15-19 15-32m241 2 6 31" stroke-width="2"/>
+<g transform="rotate(-9 191 65)">
+<path d="M125 20q-24 0-25 22v26q0 22 24 22h9l-4 19 33-19h64q19 0 20-21V42q0-22-22-22Z" fill="#4574ed"/>
+<path d="M127 46h90m-90 17h54" stroke="white" stroke-width="5.3"/>
+</g>
+<g transform="rotate(8 316 76)">
+<path fill="#ffcb55" d="M258 75c0-24 26-44 57-44 32 0 57 19 57 43 0 13-6 24-17 32l9 22-32-12q-8 2-17 2c-32 0-57-19-57-43Z"/>
+<path d="M315 93c-10-9-26-18-19-30 5-8 14-6 19 2 6-8 15-10 20-1 6 11-10 21-20 29Z" fill="#fff"/>
+</g>
+<path d="m259 17-5-11m15 21 11-11m-2 21 12-3M53 124l-14-6m22-5-9-13m354-14 5-13m7 21 13-7" stroke="#4574ed" stroke-width="3.7"/>
+<path d="m211 158 10-3 4-12 4 12 11 3-11 4-4 13-4-13Zm189-118 7-3 3-10 3 10 9 3-9 3-3 10-3-10Z" fill="#ffcb55" stroke-width="2.4"/>
+<g>
+<path d="M69 241q3-29 39-40l29-8q29-2 45 20l19 28Z" fill="#ff8459"/>
+<path d="M112 178q3 16-4 23c4 12 29 17 36 7l-5-19Z" fill="#ffdfc1"/>
+<path d="M113 186q9 9 28 13l-2-13Z" fill="#172940" stroke-width="1.6"/>
+<path d="M104 172c-6-35 18-56 51-54q18 2 20 26l11 12q3 4-9 7 1 27-18 31c-12 2-29-2-39-13Z" fill="#ffdfc1"/>
+<path d="M99 186c-13 3-23-6-22-17-20-6-20-29 0-34-5-17 10-28 25-24 4-16 24-22 37-11 16-15 40 0 33 17q17 0 14 12c-3 10-20 13-33 6-9 12-22 14-31 12l-3 18-6 2-4 14Z" fill="#172940"/>
+<path d="M118 161c-4-12-18-5-13 6q2 6 11 6" fill="#ffdfc1"/>
+<path d="M120 208q5 16 23 15m-31-14q-23 12-23 31m67-25 9 26" stroke-width="2.5"/>
+<path d="M163 149v4m1 22q7 2 11-5" stroke-width="3.5"/>
+<path d="M149 164h6" stroke="#f3956b" stroke-width="5"/>
+<path d="M191 227q15-22 27-37c7-8 11-2 7 6l-5 9 18-11c10-5 13 1 5 8l-12 9c23-13 26-1 8 7-1 10-10 16-20 18l-3 5h-20Z" fill="#ffdfc1"/>
+<path d="m170 241 13-23 16-12 24 21-5 14" fill="#ff8459"/>
+<path d="m194 213 24 20" stroke-width="2"/>
+</g>
+<g>
+<path d="M371 195q3-29-20-44c9-29 22-42 44-35 20 7 20 31 16 46-6 17 6 19 18 27q22 18-1 36l-48-1Z" fill="#172940"/>
+<path d="M373 131q17-25 23-12l-6 18Z" fill="#ffcb55"/>
+<path d="M292 241q12-31 36-39l36-5q54 1 62 44Z" fill="#4976eb"/>
+<path d="M343 184v16l-13 1q-15 17 13 14 17-2 26-18l-11-25Z" fill="#ffdfc1"/>
+<path d="M343 201v-16l16-4-5 11Z" fill="#172940"/>
+<path d="M374 159c-3-21-26-34-52-21q-11 4-14 23l-11 10q-3 4 9 7c3 25 21 29 44 14" fill="#ffdfc1"/>
+<path d="M362 168q-16-5-22-23c-5 10-30 14-41 10 6-16 19-34 42-35 29-2 49 13 52 35 1 17-6 36-25 39l-4-12Z" fill="#172940"/>
+<path d="M360 169c2-11 20-10 15 3q-3 8-12 7" fill="#ffdfc1"/>
+<circle cx="367" cy="180" r="4.7" fill="#ffcb55" stroke-width="2.1"/>
+<path d="M321 165v4m-1 20q-7 3-12-5" stroke-width="3.5"/>
+<path d="M333 179h6" stroke="#f3956b" stroke-width="5"/>
+<path d="M326 216c10 12 43 4 51-15m-14 40q4-18 20-21" stroke-width="2.4"/>
+<path d="M314 241h-44l-9-6c-14-6-12-13-1-10-17-11-13-17-4-13l17 7c-10-9-3-14 4-9l13 10 14 3Z" fill="#ffdfc1"/>
+<path d="m289 241 9-24 21 7" fill="#4976eb"/>
+</g>
+<path d="M32 241h420" stroke-width="3.6"/>
+<path d="m438 144 4-11m2 17 12-4M69 204c-14-3-18-10-18-21q17 2 18 21Z" stroke="#4574ed"/>
+<path d="M50 56q3-13 13-8 11 7-6 12C41 66 29 77 29 97" stroke-dasharray="4 7" stroke-width="2.2"/>
+</svg>
+</div>
+<div class="tools"><div class="filters" role="group" aria-label="按主题筛选"><button type="button" data-scope="all" aria-pressed="true">全部场景</button><button type="button" data-scope="0" aria-pressed="false">心态与自我展示</button><button type="button" data-scope="1" aria-pressed="false">聊天与约会</button><button type="button" data-scope="2" aria-pressed="false">信任与共情</button><button type="button" data-scope="3" aria-pressed="false">双方边界</button></div><span id="count" aria-live="polite">共 12 个场景</span></div>
+<div class="grid"><a href="#s1" class="tile g0" data-group="0" data-key="找出不敢开口的具体原因，设计一次能尝试、能停下的小练习。 社恐 紧张 自卑 心态 冷场 搭话 胆小 陌生人 破冰 害羞 一到朋友聚会就怕插话会冷场，能陪我练习怎么开口吗？ 我线上能聊，线下一见喜欢的人就脑子空白，明天想先练一个小动作。 上次兴趣班打招呼没人接，这回连教室都不敢早去了，怎么重新练？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(10 32 32)">
+      <path fill="#d6e5ff" d="M29 43h6v11h-6z"/>
+      <rect x="19" y="52" width="26" height="6" rx="3" fill="#4976eb"/>
+      <path d="M16 25v4a16 16 0 0 0 32 0v-4M14 25h4m28 0h4"/>
+      <rect x="21" y="6" width="22" height="33" rx="11" fill="#4976eb"/>
+      <path fill="#d6e5ff" d="M21 25v-8a11 11 0 0 1 22 0v8z"/>
+      <path d="M22 15h6m8 0h6m-21 5h7m8 0h7"/>
+      <path d="M28 30q1 3 4 3" stroke="#fff"/>
+    </g>
+    <path fill="#ffce55" d="m12 8 1.7 5.3L19 15l-5.3 1.7L12 22l-1.7-5.3L5 15l5.3-1.7z"/>
+    <path d="m52 20 4-5m-2 10 6-1M7 33l4 1"/></svg><span class="number">01</span></div><h2>开口练习</h2><p>聚会时总怕插不上话，怎么开口？</p><div class="tile-end"><span class="tag">心态与自我展示</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s2" class="tile g0" data-group="0" data-key="从一件真实小事里找出你的选择和贡献，把自我介绍说得具体自然。 自我介绍 简介 朋友圈 相亲 形象 吸引力 读书会要简单介绍自己，我只会报公司和工龄，平时倒是常帮朋友选书。怎么说自然点？ 相亲资料上我写了五个形容词，能帮我用照顾老猫的事换掉吗？ 想发条朋友圈介绍我在公益活动里的作用，路线是大家定的，我只负责带队，别写成邀功。">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 32 32)">
+      <rect x="8" y="16" width="48" height="37" rx="5" fill="#4976eb"/>
+      <rect x="8" y="13" width="48" height="36" rx="5" fill="#fff"/>
+      <path fill="#d6e5ff" d="M8 21v-3q0-5 5-5h38q5 0 5 5v3z"/>
+      <rect x="26" y="6" width="12" height="11" rx="3" fill="#ffce55"/>
+      <path d="M31 10h2"/>
+      <circle cx="22" cy="31" r="5" fill="#d6e5ff"/>
+      <path d="M14 43q1-7 8-7t8 7z" fill="#4976eb"/>
+      <path d="M35 28h14m-14 6h10m-10 7h13"/>
+    </g>
+    <path d="m50 10 2-5m2 8 5-3M8 50l-4 3"/></svg><span class="number">02</span></div><h2>真实介绍</h2><p>怎么介绍自己，才能让人记住？</p><div class="tile-end"><span class="tag">心态与自我展示</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s3" class="tile g1" data-group="1" data-key="沿着连续几轮对话，找出双方参与、期待或表达最先变化的地方。 聊天记录 尴尬 变冷 关系 话题 这是我们从上周到今天的十几条聊天，能帮我找第一处从互相分享变成我单方面追问的地方吗？ 我们聊了两个月，天天互发表情包。我想发展关系却从没提过，能复盘下究竟卡在哪一层吗？ 我把三段约球的群聊都贴了，每次大家先响应后来没下文，帮我找流程里哪一步没接上。">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 28 26)">
+      <path fill="#ff8053" d="M15 9h25q9 0 9 9v14q0 8-9 8H24L13 47l1-7q-8-1-8-9V18q0-9 9-9z"/>
+      <path stroke="#fff" stroke-width="3" d="M15 19h23m-23 7h11"/>
+    </g>
+    <path fill="#ffce55" d="m44 47 5-5 10 10a3.6 3.6 0 0 1-5 5z"/>
+    <circle cx="38" cy="36" r="14" fill="#fff"/>
+    <circle cx="38" cy="36" r="10" fill="#ffe1c2"/>
+    <path d="M32 36q0-5 6-6" stroke="#fff" stroke-width="2.8"/>
+    <path d="m51 16 6-3M48 10l3-5"/></svg><span class="number">03</span></div><h2>聊天复盘</h2><p>我们从哪一句开始聊偏了？</p><div class="tile-end"><span class="tag">聊天与约会</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s4" class="tile g1" data-group="1" data-key="消息发出后没等到回应，判断该停下还是需要确认一件具体安排。 已读不回 不理 冷淡 断联 没回复 不回消息 催促 我昨天发了晚安，他没回。今天特别想问他是不是烦我了，要再发吗？ 说好一起报名周末的课，她没回选哪个时段，下午四点关报名，还用再提醒吗？ 这两天她都只回一个“嗯”，我刚写了三屏解释，发不发？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 30 31)">
+      <rect x="6" y="15" width="46" height="32" rx="4" fill="#ffe1c2"/>
+      <path fill="#ff8053" d="m8 46 19-17q2-2 4 0l19 17q-1 1-3 1H11q-2 0-3-1z"/>
+      <path fill="#fff" d="m7 17 19 16q3 2 6 0l19-16q-1-2-4-2H11q-3 0-4 2z"/>
+    </g>
+    <circle cx="44" cy="42" r="16" fill="#ff8053"/>
+    <circle cx="44" cy="42" r="12" fill="#fff"/>
+    <path d="M44 34v8l6 3"/>
+    <path d="m11 12-3-5m9 4V5m35 12 5-2"/></svg><span class="number">04</span></div><h2>冷回复处理</h2><p>对方没回消息，还要再发吗？</p><div class="tile-end"><span class="tag">聊天与约会</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s5" class="tile g1" data-group="1" data-key="从对方刚说的细节接下去，兼顾轻松互动和相互了解，写出能直接发的一句。 回复 回话 话题 幽默 查户口 怎么回 我们正聊吃饭，他刚说自己第一次包饺子全煮破了，我想回得好玩一点又不笑话他。 她刚回“周末一般去看展”。我已经问了三道题了，下一句怎么接才不像查户口？ 我俩正聊一部电影，已经互相发了好多梗图，怎么自然聊到彼此的喜好？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 24 25)">
+      <path fill="#ffe1c2" d="M17 9h15q12 0 12 12v4q0 11-12 11H20l-10 7 1-9q-6-3-6-10v-3Q5 9 17 9z"/>
+      <g fill="#172940" stroke="none">
+        <circle cx="16" cy="22" r="2.2"/><circle cx="24" cy="22" r="2.2"/><circle cx="32" cy="22" r="2.2"/>
+      </g>
+    </g>
+    <g transform="rotate(6 41 41)">
+      <path fill="#ff8053" d="M34 27h13q12 0 12 12v3q0 7-6 10l1 7-10-6H34q-12 0-12-12v-2q0-12 12-12z"/>
+      <path d="M34 36v2m13-2v2m-11 5q4 6 9 0"/>
+    </g>
+    <path d="M49 16q5 0 6-6 1 6 6 6-5 1-6 6-1-5-6-6z" fill="#ffce55"/></svg><span class="number">05</span></div><h2>自然接话</h2><p>对方刚说完这句，我怎么接？</p><div class="tile-end"><span class="tag">聊天与约会</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s6" class="tile g1" data-group="1" data-key="顺着共同话题表达好感，给出容易答复的邀请，也为拒绝和暂缓留出空间。 邀约 约会 邀请 表白 喜欢 心动 告白 暧昧 我和她是朋友，我想告诉她最近对她有好感，但不想要求她现在就给答复。帮我写一句。 我们聊到都爱看脱口秀。我想第一次约他线下见面，怎么发邀请？ 之前一直是一群人玩，我想明确地约她单独出去一次，别让她以为又是聚会。">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 32 32)">
+      <path fill="#ff8053" d="M8 26 28 9q4-3 8 0l20 17v25q0 4-4 4H12q-4 0-4-4z"/>
+      <rect x="15" y="13" width="34" height="32" rx="4" fill="#fff"/>
+      <path fill="#ff8053" d="M32 34c-2-2-9-5-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5-7 8-9 10z"/>
+      <path fill="#ffe1c2" d="m8 26 24 17 24-17v25q0 4-4 4H12q-4 0-4-4z"/>
+      <path fill="#ff8053" d="m10 54 19-15q3-2 6 0l19 15q-1 1-3 1H13q-2 0-3-1z"/>
+    </g>
+    <path d="m9 19-5-2m9-3-3-5"/>
+    <path fill="#ffce55" d="m52 5 1.7 5.3L59 12l-5.3 1.7L52 19l-1.7-5.3L45 12l5.3-1.7z"/></svg><span class="number">06</span></div><h2>表达好感与邀约</h2><p>想约对方出来，怎么说才自然？</p><div class="tile-end"><span class="tag">聊天与约会</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s7" class="tile g1" data-group="1" data-key="把约好的见面安排成一个主要活动和一个可选去处，兼顾预算、节奏与返程。 第一次约会 约会地点 转场 预算 初次见面 我们确定周日第一次见面，就在车站附近，只有九十分钟，每人四十块，能怎么安排？ 约会已经定了，原本准备逛公园，但预报有雨，想改成室内还能一起做点事。 我们正在约会，展看完得比预计快，还有一个小时。我怎么提议下一站，又让对方方便回家？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(6 32 32)">
+      <path fill="#ffe1c2" d="M47 15q5-1 6 5l7 29q1 3-3 3H40z"/>
+      <rect x="8" y="12" width="44" height="43" rx="5" fill="#fff"/>
+      <path fill="#ff8053" d="M8 25v-8q0-5 5-5h34q5 0 5 5v8z"/>
+      <rect x="16" y="6" width="5" height="12" rx="2.5" fill="#fff"/>
+      <rect x="39" y="6" width="5" height="12" rx="2.5" fill="#fff"/>
+      <path d="M16 33h3m8 0h3m8 0h3M16 44h3m8 0h3" stroke-width="3"/>
+      <circle cx="40" cy="44" r="7" fill="#ffce55"/>
+      <path d="m37 44 2 2 4-5"/>
+    </g>
+    <path d="M6 19 3 15m5-2-1-5"/></svg><span class="number">07</span></div><h2>见面安排</h2><p>约好了见面，接下来怎么安排？</p><div class="tile-end"><span class="tag">聊天与约会</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s8" class="tile g2" data-group="2" data-key="结合对方的需要、你们的熟悉程度和自己的余力，选一件不让人为难的小事。 礼物 想念 帮忙 送礼 感谢 主动 刚认识的朋友帮我拍了一组照片，我想送个礼物答谢，怎么拿捏轻重才不让人有回礼压力？ 同学说周末搬家，没找我帮忙。我有车，怎么问一句他需不需要搭把手？ 和刚认识的球友每周都聊得不错。我想平时也打个招呼，怎样联系比较自然，不会过于热情？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="52" rx="25" ry="5" fill="#c7efe0"/>
+    <g transform="rotate(-6 31 35)">
+      <path fill="#c7efe0" d="M43 25q15-4 15 7 0 10-16 11v-6q10 0 10-5 0-4-8-1z"/>
+      <path fill="#35aa8e" d="M10 25q0 26 18 26h3q17 0 17-26z"/>
+      <ellipse cx="29" cy="25" rx="19" ry="5" fill="#fff"/>
+      <path d="M17 26q12-3 24 0" stroke-width="2.6"/>
+      <path fill="#fff" d="M29 45c-2-1-6-4-6-7a3.2 3.2 0 0 1 6-1 3.2 3.2 0 0 1 6 1c0 3-4 6-6 7z"/>
+    </g>
+    <path d="M20 17c3-4-4-5-1-9m10 7c4-4-4-7 0-11m9 10c3-3-2-4 0-7"/>
+    <path fill="#ffce55" d="m51 8 1.5 4.5L57 14l-4.5 1.5L51 20l-1.5-4.5L45 14l4.5-1.5z"/></svg><span class="number">08</span></div><h2>适度关心</h2><p>想关心对方，又怕太打扰。</p><div class="tile-end"><span class="tag">信任与共情</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s9" class="tile g2" data-group="2" data-key="把许诺和已经做过的事并排看，决定下一步可以放心交给对方什么。 失约 说到做到 判断 可靠 诚意 靠谱 他说会负责同学聚会的场地，已经过了我们约好的订餐日。我怎么判断他办到哪了？ 她对我很好，可每次说要帮我看作品都没下文。我这次还靠她吗？ 一位很有名的策展人说能带我参展，值得为这个机会停掉自己手里的活吗？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-8 29 31)">
+      <rect x="9" y="9" width="39" height="48" rx="5" fill="#35aa8e"/>
+      <rect x="14" y="14" width="29" height="38" rx="2" fill="#fff"/>
+      <path fill="#c7efe0" d="M20 17V9h5a4 4 0 0 1 8 0h5v8z"/>
+      <path stroke="#35aa8e" stroke-width="2.7" d="m18 25 2 2 4-5m-6 13 2 2 4-5m-6 13 2 2 4-5"/>
+      <path d="M29 25h9m-9 10h8m-8 10h4"/>
+    </g>
+    <g transform="rotate(27 48 40)">
+      <path fill="#ffce55" d="M44 25q0-3 3-3h2q3 0 3 3v24l-4 8-4-8z"/>
+      <path fill="#c7efe0" d="M44 29v-4q0-3 3-3h2q3 0 3 3v4z"/>
+      <path d="M44 49h8m-5 5h2"/>
+    </g></svg><span class="number">09</span></div><h2>核对承诺</h2><p>对方答应的事，能放心吗？</p><div class="tile-end"><span class="tag">信任与共情</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s10" class="tile g2" data-group="2" data-key="听清对方当时有哪些选择，先回应处境，再决定要不要一起找办法。 失落 难过 安慰 情绪 倾听 烦恼 抱怨 室友说答辩没过，觉得对不起爸妈，还说先别给建议。我回什么好？ 同事抱怨被临时加活，最后问我明天该怎么跟主管谈。怎么回？ 朋友一边骂前任一边又说想复合，我怎么听懂他到底想聊什么？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 33 22)">
+      <path fill="#35aa8e" d="M33 37C27 32 16 26 16 17a9.2 9.2 0 0 1 17-5 9.2 9.2 0 0 1 17 5c0 9-11 15-17 20z"/>
+      <path d="M21 18q0-5 5-5" stroke="#fff" stroke-width="2.7"/>
+    </g>
+    <path fill="#c7efe0" d="m13 40 8-5q4-2 9 0l7 3q4 2 2 6l14-8q4-2 6 1 2 3-2 6L38 55q-3 2-9 0l-13-4z"/>
+    <path d="M39 44q-2 2-6 1l-6-2"/>
+    <path fill="#ffce55" d="M5 39l9-3 6 17-9 4z"/>
+    <path d="M13 51h.2M10 23l-6-1m8-5-5-4m45 15 5-2"/></svg><span class="number">10</span></div><h2>共情回应</h2><p>朋友在诉苦，该先听还是给建议？</p><div class="tile-end"><span class="tag">信任与共情</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s11" class="tile g3" data-group="3" data-key="弄清自己愿意做什么、愿意承担什么，再把拒绝说清楚，留住真实可行的选择。 不同意 拒绝 不好意思 不想去 愧疚 朋友让我周末替他拍一整场婚礼，我完全不想接，又怕伤感情，怎么拒绝？ 她提议去看演唱会，我很想去，可前排票超过预算。怎么说还能一起去？ 爸妈希望我每周都回家，我想留几个周末给自己。怎么做决定再跟他们谈？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(5 32 32)">
+      <rect x="28" y="5" width="8" height="52" rx="3" fill="#ffce55"/>
+      <path fill="#9579e7" d="M12 10h37l10 9-10 9H12z"/>
+      <path d="M23 19h21m-5-5 5 5-5 5" stroke="#fff" stroke-width="2.6"/>
+      <path fill="#e3dcfa" d="M52 32H15L5 41l10 9h37z"/>
+      <path d="M41 41H20m5-5-5 5 5 5"/>
+    </g>
+    <path d="M19 58q10-2 21 0M6 23l4 3M5 29h5"/></svg><span class="number">11</span></div><h2>选择与拒绝</h2><p>不想答应，又怕伤感情，怎么说？</p><div class="tile-end"><span class="tag">双方边界</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a><a href="#s12" class="tile g3" data-group="3" data-key="先停下可能让人不舒服的动作，核对影响，提出由自己落实的补救。 道歉 拒绝 不尊重 过界 说错话 伤害 分寸 朋友说我总在聚会上拿她的口音开玩笑，昨天她直接说很难堪。我该怎么补救？ 昨天我迟到四十分钟，害同伴错过开场。除了道歉还能做什么？ 我想牵手，她把手抽了回去。我现在该怎么做才不会给她压力？">
+    <div class="tile-top"><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-8 32 33)">
+      <path fill="#9579e7" d="M32 56C22 48 6 36 6 23a14 14 0 0 1 26-7 14 14 0 0 1 26 7c0 13-16 25-26 33z"/>
+      <path d="m32 16-5 8 7 4-5 10 7 4-4 14"/>
+      <path d="M12 23q0-7 7-8" stroke="#fff" stroke-width="2.8"/>
+      <g transform="rotate(-22 32 33)">
+        <rect x="15" y="27" width="34" height="12" rx="6" fill="#ffce55"/>
+        <rect x="26.5" y="27" width="11" height="12" rx="2" fill="#e3dcfa"/>
+        <path d="M21 31h.1m-.1 4h.1M43 31h.1m-.1 4h.1"/>
+      </g>
+    </g>
+    <path d="M49 44l5 4m-10 1 2 6M8 12 5 9"/></svg><span class="number">12</span></div><h2>越界修复</h2><p>我让对方不舒服了，怎么补救？</p><div class="tile-end"><span class="tag">双方边界</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div></a></div>
+<div id="empty" hidden><h2>没找到合适的场景</h2><p>换个关键词试试，或回到全部场景。</p><button type="button" class="primary">清空筛选</button></div>
+</section>
+<article id="s1" class="view detail g0" data-name="开口练习">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 01　/　开口练习</div><h1>聚会时总怕插不上话，怎么开口？</h1><p>找出不敢开口的具体原因，设计一次能尝试、能停下的小练习。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(10 32 32)">
+      <path fill="#d6e5ff" d="M29 43h6v11h-6z"/>
+      <rect x="19" y="52" width="26" height="6" rx="3" fill="#4976eb"/>
+      <path d="M16 25v4a16 16 0 0 0 32 0v-4M14 25h4m28 0h4"/>
+      <rect x="21" y="6" width="22" height="33" rx="11" fill="#4976eb"/>
+      <path fill="#d6e5ff" d="M21 25v-8a11 11 0 0 1 22 0v8z"/>
+      <path d="M22 15h6m8 0h6m-21 5h7m8 0h7"/>
+      <path d="M28 30q1 3 4 3" stroke="#fff"/>
+    </g>
+    <path fill="#ffce55" d="m12 8 1.7 5.3L19 15l-5.3 1.7L12 22l-1.7-5.3L5 15l5.3-1.7z"/>
+    <path d="m52 20 4-5m-2 10 6-1M7 33l4 1"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">读书会散场，大家聊得很热闹，我一靠近就怕没人理。</div><div class="response">可以先练习加入一个还留着空位的小圈子。你担心的是“没人接话，我会尴尬地站着”，先给自己留好退路。等大家说完一轮，试一句“刚才你们提到的那个结尾，我也读了两遍。你们觉得他最后想通了吗？”有人接话就先听。没人接就点点头，去拿自己的书。今晚能说完一句、留出回应的空当，就算练完。回来记一句，没人立刻接话时，你实际做到了什么？</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>先确认练习对象有没有明确拒绝接触。若已被拒绝，停止现实接触，改用独自朗读或经同意的模拟。否则先指出从哪里开始退缩。</li><li>把“我肯定不行”改写成一个能观察的预判，例如“问完以后我会卡住”。再判断最费力的是缺经验、缺下一步，还是怕结果。</li><li>只给最费力的一项减负。缺经验就先和熟人演一次，没思路就准备一句情境问题，怕结果就把完成标准改成说清一句且允许对方离开。</li><li>选一个双方都方便的时机，配一条开场和一条结束语。对方忙、戴着耳机或没有回应时，跳过或收尾，不重复拦问。</li><li>复盘只记原预判、发生了什么、下次保留或改动哪一点。能主动开口或在不合适时主动停下，都可以结束本次练习。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课把自信和必然受到欢迎连在一起。练习只能观察自己的选择，不能替别人预测好感。</li><li>一时紧张与持续影响生活的困扰需要区分。不要给用户贴人格标签，也别用强行接近陌生人的方式练胆。</li><li>对方已拒绝时不要把真人当练习对象。开场演讲稿等写作请求也不适用。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>A02 第 2–3 页以跑步作类比。知道运动可能有益的人，每次出门前仍要做大量心理准备，难点落在启动和重复。A01 第 3 页又描述有人试着打招呼后，发现没得到预期回应也可以承受。这是讲者的经验概括，没有统一次数或长期效果记录。</p><ul><li>一件事值不值得做，和此刻觉得它有多难，是两个不同的问题。</li><li>A02 第 3–4 页把受阻的时点分为开始之前、过程中受挫、等不到预期结果。</li><li>同样说“我不行”，背后可能是没练过、不知道下一步，或者怕别人不喜欢自己。</li><li>A01 第 2–3 页提醒，预判自己会出丑时，注意力容易离开眼前的交流。</li><li>把目标缩到自己能完成的一次表达，再用实际经历更新预判。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="一到朋友聚会就怕插话会冷场，能陪我练习怎么开口吗？" aria-pressed="true">朋友聚会</button><button type="button" class="option" data-seed="我线上能聊，线下一见喜欢的人就脑子空白，明天想先练一个小动作。" aria-pressed="false">线下见面</button><button type="button" class="option" data-seed="上次兴趣班打招呼没人接，这回连教室都不敢早去了，怎么重新练？" aria-pressed="false">兴趣班</button></div>
+    <textarea aria-label="开口练习提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">一到朋友聚会就怕插话会冷场，能陪我练习怎么开口吗？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>交付一张练习卡，写明卡点、原预判、最小动作、开场与退出原话，以及当场能核对的完成标准。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s2">真实介绍 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s5">自然接话 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s2" class="view detail g0" data-name="真实介绍">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 02　/　真实介绍</div><h1>怎么介绍自己，才能让人记住？</h1><p>从一件真实小事里找出你的选择和贡献，把自我介绍说得具体自然。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 32 32)">
+      <rect x="8" y="16" width="48" height="37" rx="5" fill="#4976eb"/>
+      <rect x="8" y="13" width="48" height="36" rx="5" fill="#fff"/>
+      <path fill="#d6e5ff" d="M8 21v-3q0-5 5-5h38q5 0 5 5v3z"/>
+      <rect x="26" y="6" width="12" height="11" rx="3" fill="#ffce55"/>
+      <path d="M31 10h2"/>
+      <circle cx="22" cy="31" r="5" fill="#d6e5ff"/>
+      <path d="M14 43q1-7 8-7t8 7z" fill="#4976eb"/>
+      <path d="M35 28h14m-14 6h10m-10 7h13"/>
+    </g>
+    <path d="m50 10 2-5m2 8 5-3M8 50l-4 3"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">相亲简介写‘我热爱生活、有耐心’太空。周六我常陪外婆逛早市，学她挑番茄，上周第一次自己做成番茄牛腩。</div><div class="response">可以写成“周六我常跟外婆逛早市，最近在跟她学怎么挑番茄。上周第一次自己做成了一锅番茄牛腩。”早市和挑番茄的细节已经让人看到你怎么过周末，可以删掉“热爱生活、有耐心”。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>确认这段介绍给谁看、用在哪里、希望别人了解哪一点。若对方只问一个事实，先直接回答，确实不需要时到此为止。</li><li>从用户材料中挑一件能看见本人动作的小事。只有“靠谱、热爱生活”之类评价时，先问“最近哪件小事最像你，你当时做了什么？”不代编事实。</li><li>分开记下背景、本人选择、他人帮助和已知结果。删除无法证实的数字、地位暗示、他人隐私和从未发生的结局。</li><li>按用途写成两三句话。第一句给出场景，第二句写一个具体动作，结尾留一个对方愿意就能问下去的细节。</li><li>读回一遍，删掉“所以我很优秀”一类结论。若删掉头衔或品牌后仍能看出这个人做过什么，就可以交稿。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课有用包装和留白引导别人高估资源的倾向。协作成果要交代自己的份额，不能虚构人脉、资产或经历。</li><li>不要根据对方的性别、收入、头像推定其偏好。收件人没表达过兴趣时，选用户愿意公开的普通经历。</li><li>求职履历核验、商业广告和虚构人物设定各有自己的要求。此处只处理本人日常社交中的真实表达。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B07 第 3 页假设有人在一次牌局听到建议，后来房子升值。讲者用这个故事演示，听者可能从具体经历中理解一段人脉如何发挥作用。该课没有提供交易记录或听众反应。整理时只保留“谁给了建议、自己做了什么、后来怎样”三个能分开的事实，避免把结果全归为个人能力。</p><ul><li>介绍自己时，听者更容易从一次具体选择中看出你在意什么。</li><li>B07 第 2–3 页区分本人能做的事，以及碰巧认识谁、去过哪里。</li><li>A05 第 1 页提醒，自己最想展示的优点未必回答了对方的问题。</li><li>A06 第 2 页指出，急着证明自己容易把一件简单的事讲成一段辩解。</li><li>说清场景、本人动作和真实结果，留一点能让对方自然接话的细节。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="读书会要简单介绍自己，我只会报公司和工龄，平时倒是常帮朋友选书。怎么说自然点？" aria-pressed="true">读书会</button><button type="button" class="option" data-seed="相亲资料上我写了五个形容词，能帮我用照顾老猫的事换掉吗？" aria-pressed="false">相亲简介</button><button type="button" class="option" data-seed="想发条朋友圈介绍我在公益活动里的作用，路线是大家定的，我只负责带队，别写成邀功。" aria-pressed="false">朋友圈</button></div>
+    <textarea aria-label="真实介绍提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">读书会要简单介绍自己，我只会报公司和工龄，平时倒是常帮朋友选书。怎么说自然点？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>提供一版适合原场合直接说或发布的介绍，再指出保留的真实细节和删去的一处自我评价，材料不足时只追问关键事实。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s1">开口练习 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s6">表达好感与邀约 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s3" class="view detail g1" data-name="聊天复盘">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 03　/　聊天复盘</div><h1>我们从哪一句开始聊偏了？</h1><p>沿着连续几轮对话，找出双方参与、期待或表达最先变化的地方。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 28 26)">
+      <path fill="#ff8053" d="M15 9h25q9 0 9 9v14q0 8-9 8H24L13 47l1-7q-8-1-8-9V18q0-9 9-9z"/>
+      <path stroke="#fff" stroke-width="3" d="M15 19h23m-23 7h11"/>
+    </g>
+    <path fill="#ffce55" d="m44 47 5-5 10 10a3.6 3.6 0 0 1-5 5z"/>
+    <circle cx="38" cy="36" r="14" fill="#fff"/>
+    <circle cx="38" cy="36" r="10" fill="#ffe1c2"/>
+    <path d="M32 36q0-5 6-6" stroke="#fff" stroke-width="2.8"/>
+    <path d="m51 16 6-3M48 10l3-5"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">我问她这周怎么样。她说刚搬家，箱子拆到半夜。我问住哪个区，她说城北。我又问房租多少，她回‘还行’。帮我看看哪儿聊偏了。</div><div class="response">她起初主动讲了拆箱到半夜，说明有内容可接。你想多了解她，她有没有意愿聊住处和开销还不清楚。第一处可以调整的是‘住哪个区’，从她刚经历的辛苦转到了住址，下一句又问租金，连起来像在登记资料。也可能她只是忙着收拾。回到当时，可以说“拆到半夜也太累了，今天总算能歇一会儿了吗？”现在不用补问租金，也别把这句追发过去。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>按先后标出发言人和关键句，圈出最后一轮双方都有新内容的交流。若只有一句零散引文，说明暂时无法定位变化，索取前后各一轮，允许隐去姓名。</li><li>检查动力。分别找出双方主动补充、追问、提出安排或想结束的原话。证据不足就记“未知”，不凭回复速度给好感打分。</li><li>检查方向。分别列出用户想达到什么、对方明确说过什么。若对方已拒绝或只想维持原关系，停止设计推进话术，指出应尊重的那一句。</li><li>检查操作。在最早的变化处看是否连续追问、忽略对方刚说的内容、突然加深话题或未给回应空间。用一条原话支持判断，再给一种同样说得通的替代解释。</li><li>只改一个最早可改变的动作，示范当时可以怎么回应。标清这是回看用的改写，只有当下仍适合联系时才建议发新消息。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课把朋友圈包装当作动力来源。实际记录只能说明此次互动，无法据此断定价值高低或关系前景。</li><li>不照搬 B05 第 3–4 页故意让对方难受来增加关注的建议。回应变多也可能源自压力。</li><li>记录缺上下文时明确不确定性。出现明确拒绝、要求停止联系或已拉黑时，复盘止于识别边界。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B04 第 4 页假设双方已经聊了三个月，仍然只在开玩笑。讲者认为问题可能出在关系方向一直没表达。B06 第 1 页补充，朋友之间同样能聊得很愉快。这些是教学设问，资料没有展示当事人后来的答复，不能据此认定双方都想发展恋爱关系。</p><ul><li>B04 从愿不愿意聊、想聊到哪里、具体怎么说三个角度检查一段对话。</li><li>课程用吸引力解释动力，在实际记录里只能看到回应、补充和主动提问等行为。</li><li>方向要分别写出自己的期待和对方明确表达的意愿。</li><li>B05 第 4 页提醒，单条消息可能掩盖前面几轮已经发生的变化。</li><li>先找最早出现分歧或节奏改变的位置，才知道改一句话能解决多少问题。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="这是我们从上周到今天的十几条聊天，能帮我找第一处从互相分享变成我单方面追问的地方吗？" aria-pressed="true">聊天记录</button><button type="button" class="option" data-seed="我们聊了两个月，天天互发表情包。我想发展关系却从没提过，能复盘下究竟卡在哪一层吗？" aria-pressed="false">关系进展</button><button type="button" class="option" data-seed="我把三段约球的群聊都贴了，每次大家先响应后来没下文，帮我找流程里哪一步没接上。" aria-pressed="false">约球群聊</button></div>
+    <textarea aria-label="聊天复盘提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">这是我们从上周到今天的十几条聊天，能帮我找第一处从互相分享变成我单方面追问的地方吗？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>交付一份短复盘，按动力、方向、操作各列一条证据或未知项，指出首个转折、另一种解释、可替换的一句话和停止条件。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s4">冷回复处理 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s5">自然接话 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s4" class="view detail g1" data-name="冷回复处理">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 04　/　冷回复处理</div><h1>对方没回消息，还要再发吗？</h1><p>消息发出后没等到回应，判断该停下还是需要确认一件具体安排。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 30 31)">
+      <rect x="6" y="15" width="46" height="32" rx="4" fill="#ffe1c2"/>
+      <path fill="#ff8053" d="m8 46 19-17q2-2 4 0l19 17q-1 1-3 1H11q-2 0-3-1z"/>
+      <path fill="#fff" d="m7 17 19 16q3 2 6 0l19-16q-1-2-4-2H11q-3 0-4 2z"/>
+    </g>
+    <circle cx="44" cy="42" r="16" fill="#ff8053"/>
+    <circle cx="44" cy="42" r="12" fill="#fff"/>
+    <path d="M44 34v8l6 3"/>
+    <path d="m11 12-3-5m9 4V5m35 12 5-2"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">说好周日看展，我问他上午还是下午，没回。今晚八点停止预约，怎么办？</div><div class="response">可以补一条，只交代预约时间。“展览今晚八点截止预约。我打算七点半订上午场，你要是也方便，七点半前告诉我就好。没收到消息的话，我就先订自己那张。”七点半仍没回复就只订自己的票。别追加“你是不是不想见我”，眼下要解决的是订票。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>先区分新消息与已发生的损害。单问是否再发，直接看对方的联络意愿。对方要求暂停、拒绝联系或拉黑就不发，不借还东西等理由试探。若已有具体伤害需补救，转越界修复。</li><li>将事实和猜测分开写。再删掉草稿中的质问、自责和索要保证，看看还剩哪件必须处理的事。若只剩“想知道对方还在不在乎”，建议先不发。</li><li>若确有共同待办且联系仍合适，先看上一条是否已经说清问题和截止点。说清了就按已知安排处理。仍缺关键信息时，用一条短消息说明事情、真实时间和自己能执行的默认做法。</li><li>设定结束点。发过必要信息后不接着解释，到了实际期限按自己的备选方案处理，不把沉默当接受，也不替对方作不可撤销的决定。</li><li>给用户一个此刻可以完成的动作，如把想问的话先留在草稿、继续原有行程。有新回应再根据新内容决定，别安排固定间隔的追发。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课曾把冷淡解释成考验，也给过固定的联系次数。一次沉默无法证明动机，次数不能决定继续联系的权利。</li><li>是否补发和事后修复分开处理。对方明确说不要联系，归还物品也不能成为制造接触的借口。</li><li>这套方法针对普通人际消息。涉及紧急人身危险、正式值班响应或规定时限的事务，应转入相应处理流程。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B13 第 4 页举例，一个人外出前已报备，晚归又发了安抚信息。对方没有回复，他便想继续解释或接连打电话。课堂建议停止密集联系，例子没有后续结果。讲者设定的固定次数缺乏独立依据，实际判断以对方表达的意愿和现实安排为准。</p><ul><li>消息没回是可以观察到的事实，冷淡的原因通常还不知道。</li><li>A03 第 3–4 页提醒，越急着挽回过去的热络，越容易发出一长串解释。</li><li>B10 第 2 页把这种冲动与自己急于消除不确定性联系起来。</li><li>可以先问自己，即使对方不安慰我，还有哪件实际事务需要处理？</li><li>把待办和情绪分开之后，才好决定是否需要一条只讲安排的消息。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="我昨天发了晚安，他没回。今天特别想问他是不是烦我了，要再发吗？" aria-pressed="true">晚安没回</button><button type="button" class="option" data-seed="说好一起报名周末的课，她没回选哪个时段，下午四点关报名，还用再提醒吗？" aria-pressed="false">报名截止</button><button type="button" class="option" data-seed="这两天她都只回一个“嗯”，我刚写了三屏解释，发不发？" aria-pressed="false">回复简短</button></div>
+    <textarea aria-label="冷回复处理提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">我昨天发了晚安，他没回。今天特别想问他是不是烦我了，要再发吗？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>先明确说现在发或不发，再给一条事实理由和停止条件。确有待办才附可直接发的短句，否则给一个无需对方参与的下一步。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s3">聊天复盘 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s11">选择与拒绝 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s5" class="view detail g1" data-name="自然接话">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 05　/　自然接话</div><h1>对方刚说完这句，我怎么接？</h1><p>从对方刚说的细节接下去，兼顾轻松互动和相互了解，写出能直接发的一句。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 24 25)">
+      <path fill="#ffe1c2" d="M17 9h15q12 0 12 12v4q0 11-12 11H20l-10 7 1-9q-6-3-6-10v-3Q5 9 17 9z"/>
+      <g fill="#172940" stroke="none">
+        <circle cx="16" cy="22" r="2.2"/><circle cx="24" cy="22" r="2.2"/><circle cx="32" cy="22" r="2.2"/>
+      </g>
+    </g>
+    <g transform="rotate(6 41 41)">
+      <path fill="#ff8053" d="M34 27h13q12 0 12 12v3q0 7-6 10l1 7-10-6H34q-12 0-12-12v-2q0-12 12-12z"/>
+      <path d="M34 36v2m13-2v2m-11 5q4 6 9 0"/>
+    </g>
+    <path d="M49 16q5 0 6-6 1 6 6 6-5 1-6 6-1-5-6-6z" fill="#ffce55"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">对方说“今天去山里看日出，结果雾大得连旁边的树都快看不清了”。我们正聊着，我前面已经问了好几个问题，怎么回？</div><div class="response">
+可以回“早起追日出，结果看了一场雾。光听你讲，我都能想象那条小路有多安静。”
+
+这句接住了“雾大”的画面，也说了一点你的感受，给对方留出继续讲那趟行程的空间。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>找出等着用户回应的那句话。没有当前对话、只在斟酌主动联络的频率时，先用适度关心。若有当前话题却只知道“聊不下去”，问最近一两轮原话。对方已说要休息就只写收尾。</li><li>圈出对方主动提供的一个具体词，判断是在讲经历、分享好消息，还是表达感受。若明显在倾诉难处，先回应感受，暂停调侃。</li><li>对照前两轮补足缺的一面。刚问过好几个问题，就接一句自己的看法。已经互相玩笑了几轮，就选一个可继续聊的具体细节。</li><li>按现有熟悉程度拟一句回复，至多留一个容易回答的问题。用户没提供的经历、偏好和共同回忆都不要编，允许只表达当下感受。</li><li>读一遍，看对方能否顺着聊，也能否轻松结束。删去硬转话题、连续追问和冒犯式玩笑。若对方已经收尾，就停在收尾句。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>课程提醒要避开交浅言深。刚认识时，对方略过了家庭、感情史等问题，就不要换个问法再追一次。</li><li>课中有拿星座、外貌开玩笑的示范。把玩笑放在双方都看得见的情境上，避免给人贴标签或故意冒犯。</li><li>正在交谈时才接续上一句。日常打招呼要先考虑联络频率。对方已经停止回应，先判断是否需要补充信息。对方不想聊就停。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>A09 第 2–4 页用三段教学对话演示同一场咖啡店初见。第一版连问工作、家人和爱好，第二版只顾调侃外表，第三版接住对方看电影、逛街的兴趣，再说自己的喜好。讲者借此说明怎样交替使用信息与轻松回应。对话均为课堂设定，没有后续见面记录。</p><ul><li>先看最近几轮里，对方主动带出了哪个细节，哪些问题已经答过。</li><li>课里的“主食”指能让彼此多了解一点的信息，“配菜”指回应情绪、玩笑和轻松的联想。</li><li>连续提问容易让人像在填表，一直逗乐又可能聊完还不知道对方喜欢什么。</li><li>拿电影、天气或眼前的小事作桥梁，从对方的经历聊到自己的真实感受，留给对方一个接话的地方。</li><li>话题能聊到多深，取决于双方已经分享了多少，以及对方愿不愿意接着聊。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="我们正聊吃饭，他刚说自己第一次包饺子全煮破了，我想回得好玩一点又不笑话他。" aria-pressed="true">聊做饭</button><button type="button" class="option" data-seed="她刚回“周末一般去看展”。我已经问了三道题了，下一句怎么接才不像查户口？" aria-pressed="false">聊看展</button><button type="button" class="option" data-seed="我俩正聊一部电影，已经互相发了好多梗图，怎么自然聊到彼此的喜好？" aria-pressed="false">聊电影</button></div>
+    <textarea aria-label="自然接话提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">我们正聊吃饭，他刚说自己第一次包饺子全煮破了，我想回得好玩一点又不笑话他。</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>先给一句能直接发的回复，再简短说明接住了哪个细节，语气拿不准时附一版更克制的说法。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s3">聊天复盘 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s6">表达好感与邀约 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s6" class="view detail g1" data-name="表达好感与邀约">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 06　/　表达好感与邀约</div><h1>想约对方出来，怎么说才自然？</h1><p>顺着共同话题表达好感，给出容易答复的邀请，也为拒绝和暂缓留出空间。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 32 32)">
+      <path fill="#ff8053" d="M8 26 28 9q4-3 8 0l20 17v25q0 4-4 4H12q-4 0-4-4z"/>
+      <rect x="15" y="13" width="34" height="32" rx="4" fill="#fff"/>
+      <path fill="#ff8053" d="M32 34c-2-2-9-5-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5-7 8-9 10z"/>
+      <path fill="#ffe1c2" d="m8 26 24 17 24-17v25q0 4-4 4H12q-4 0-4-4z"/>
+      <path fill="#ff8053" d="m10 54 19-15q3-2 6 0l19 15q-1 1-3 1H13q-2 0-3-1z"/>
+    </g>
+    <path d="m9 19-5-2m9-3-3-5"/>
+    <path fill="#ffce55" d="m52 5 1.7 5.3L59 12l-5.3 1.7L52 19l-1.7-5.3L45 12l5.3-1.7z"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">我们在读书会认识，最近总聊科幻。我想单独约他，想让他知道我有点喜欢他。</div><div class="response">
+可以发“上次聊到散场我还有点意犹未尽，跟你聊天很开心。周日下午想约你单独喝杯咖啡，当作一次约会，你愿意吗？”
+
+他答应了再一起选店。如果只回“最近有点忙”，回一句“好，你先忙”就可以了，先别把下个周末也排进去。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>先辨明用户要表明心意、提出见面，还是回应上一次邀约。若已经被明确拒绝，停止该项邀请，只在有必要时简短确认收到。</li><li>从对话里找一个双方真实参与过的细节，分开写出已知反应与自己的愿望。若只有礼貌回复，删去“我知道你也喜欢我”一类预设。</li><li>只表达心意时，用一句第一人称感受说清好感，给对方时间。希望见面时，加一项具体活动、一个大致时间和一句可自由选择的问法。若是约会意图，别假借工作或求助。</li><li>按原话分支。明确愿意见面就一起定细节。对方提出替代时间就核对一次。只说“再看吧”、暂未答复或表示犹豫时，先停下，把安排视为未定。</li><li>检查消息能否让人轻松说不。删去逼答、讲付出、承诺未来和追问拒绝理由的部分。对方要求不再联系时，不再发收尾消息。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>讲义提醒别从轻松闲聊突然跳到要求承诺。关系没有统一进度，朋友关系本身也可以是双方希望的结果。</li><li>课程有些例子淡化了对方的答案。明确拒绝就停止，迟疑、沉默和没有反对都不能当成同意。</li><li>答应见面只涉及这次安排。公开关系、身体接触与后续活动各自需要双方同意，任何时候都可以改变主意。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B06 第 2–4 页用雨天聊天做教学示范。讲者借正在下雨这件事插入一句好感表达，再回到原话题，意在减轻当场表态的压力。这是课堂设想，未记录对方的实际答复。第 4 页提醒对方反感时应停止。</p><ul><li>聊得开心能说明当下相处愉快，关系意愿还要听双方怎么说。</li><li>课里的“方向”提醒人先想清楚，自己只是想让对方知道心意，还是想约一次见面。</li><li>用共同经历做开头，说自己具体喜欢什么，能让这一步有来由。</li><li>好感可以轻松说出口，不必在同一条消息里要求确定长期关系。</li><li>一次只提出一个可以选择的下一步，让对方有机会接受、另提时间，或干脆拒绝。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="我和她是朋友，我想告诉她最近对她有好感，但不想要求她现在就给答复。帮我写一句。" aria-pressed="true">表达好感</button><button type="button" class="option" data-seed="我们聊到都爱看脱口秀。我想第一次约他线下见面，怎么发邀请？" aria-pressed="false">约看演出</button><button type="button" class="option" data-seed="之前一直是一群人玩，我想明确地约她单独出去一次，别让她以为又是聚会。" aria-pressed="false">单独邀请</button></div>
+    <textarea aria-label="表达好感与邀约提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">我和她是朋友，我想告诉她最近对她有好感，但不想要求她现在就给答复。帮我写一句。</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>给出一条贴合现有语气的表达或邀约，另写一行说明对方的什么回应才适合继续，已有拒绝时只给停止建议或必要的简短回应。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s4">冷回复处理 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s7">见面安排 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s7" class="view detail g1" data-name="见面安排">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 07　/　见面安排</div><h1>约好了见面，接下来怎么安排？</h1><p>把约好的见面安排成一个主要活动和一个可选去处，兼顾预算、节奏与返程。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(6 32 32)">
+      <path fill="#ffe1c2" d="M47 15q5-1 6 5l7 29q1 3-3 3H40z"/>
+      <rect x="8" y="12" width="44" height="43" rx="5" fill="#fff"/>
+      <path fill="#ff8053" d="M8 25v-8q0-5 5-5h34q5 0 5 5v8z"/>
+      <rect x="16" y="6" width="5" height="12" rx="2.5" fill="#fff"/>
+      <rect x="39" y="6" width="5" height="12" rx="2.5" fill="#fff"/>
+      <path d="M16 33h3m8 0h3m8 0h3M16 44h3m8 0h3" stroke-width="3"/>
+      <circle cx="40" cy="44" r="7" fill="#ffce55"/>
+      <path d="m37 44 2 2 4-5"/>
+    </g>
+    <path d="M6 19 3 15m5-2-1-5"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">已经约好周六下午两点在地铁口见面。四点前得回到地铁口。我们爱拍照，每人最多花 60 元，不想来回跑。</div><div class="response">
+先按地铁口旁有免费街区和饮品店来排。14 点见，沿同一条街各拍三张喜欢的招牌，14 点 45 分回到地铁口附近，相互挑一张最喜欢的。到这儿就可以结束。
+
+如果都想再坐会儿，15 点到附近喝杯东西，每人控制在 35 元内，15 点 40 分起身，留 20 分钟回地铁口。下雨就改拍有顶连廊里的光影，附近没有遮雨处就只坐店里。
+
+换场时可以问“想坐会儿看看刚才的照片，还是今天就到这儿？”</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>确认两人都愿意见面。提取可用时段、地点范围、每人预算、兴趣和出行限制。缺一两项时写明暂用假设，缺少见面意愿则先停在邀约。</li><li>选一个双方都能参与、方便到达和离开的主活动。把集合、排队、交通、活动和返程分开估时，算清每人费用，超过任一上限就缩短路线或换项目。</li><li>在步行可达处选一个节奏不同的备选活动，给出切换理由和一句现场问法。没有合适去处就只安排主活动，避免为了换场增加赶路负担。</li><li>把选择点放在主活动自然结束处。两人都愿意且时间足够才继续，有人累了、犹豫或想走就就近结束。给出下雨、排队或体力不足时的简便替代。</li><li>最后核对最晚散场时间、费用口径和返程方式。若场地、票价或开放时间尚未核实，用估算或待确认标记，不编具体店名和余票。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>课程提醒长时间坐着硬找话题容易疲惫。有共同兴趣、已经聊得投入时，也可以全程留在原地。</li><li>转场的次数没有固定标准。讲者把换场和亲密程度联系起来，不能据此推断对方的意愿，也不把私密地点或肢体接触设为目标。</li><li>已有明确的时间、无障碍、饮食或费用限制时优先满足。对方撤回见面意愿后停止安排，避免用已订票等理由施压。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>A08 第 2–4 页是讲者的拍摄自述。他在逛街时尝试牵手被拒，换过两处场景后，他说后来的牵手比较顺利，并把变化归因于转场。讲义没有记录对方的想法，无法确认两者有因果关系。这里保留他对找路、共同活动和新话题的观察。</p><ul><li>课里的“转场”可以是换地点，也可以是在附近换一种共同活动。</li><li>面对面坐着聊累了，一起看看和做做眼前的事，就有新的谈资。</li><li>一起找路、选东西或协商下一站，也能让彼此看到日常做事的样子。</li><li>活动要给交谈留出空隙，路程、排队和花费都算在见面的时间与预算里。</li><li>主活动本身应当完整，后面的活动只有双方都愿意时才加入。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="我们确定周日第一次见面，就在车站附近，只有九十分钟，每人四十块，能怎么安排？" aria-pressed="true">时间有限</button><button type="button" class="option" data-seed="约会已经定了，原本准备逛公园，但预报有雨，想改成室内还能一起做点事。" aria-pressed="false">雨天备选</button><button type="button" class="option" data-seed="我们正在约会，展看完得比预计快，还有一个小时。我怎么提议下一站，又让对方方便回家？" aria-pressed="false">提前结束</button></div>
+    <textarea aria-label="见面安排提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">我们确定周日第一次见面，就在车站附近，只有九十分钟，每人四十块，能怎么安排？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>交付一条带起止时间、每人预算和返程余量的主路线，附一个可跳过的活动、一个应变办法和一句征求意见的话。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s6">表达好感与邀约 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s11">选择与拒绝 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s8" class="view detail g2" data-name="适度关心">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 08　/　适度关心</div><h1>想关心对方，又怕太打扰。</h1><p>结合对方的需要、你们的熟悉程度和自己的余力，选一件不让人为难的小事。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="52" rx="25" ry="5" fill="#c7efe0"/>
+    <g transform="rotate(-6 31 35)">
+      <path fill="#c7efe0" d="M43 25q15-4 15 7 0 10-16 11v-6q10 0 10-5 0-4-8-1z"/>
+      <path fill="#35aa8e" d="M10 25q0 26 18 26h3q17 0 17-26z"/>
+      <ellipse cx="29" cy="25" rx="19" ry="5" fill="#fff"/>
+      <path d="M17 26q12-3 24 0" stroke-width="2.6"/>
+      <path fill="#fff" d="M29 45c-2-1-6-4-6-7a3.2 3.2 0 0 1 6-1 3.2 3.2 0 0 1 6 1c0 3-4 6-6 7z"/>
+    </g>
+    <path d="M20 17c3-4-4-5-1-9m10 7c4-4-4-7 0-11m9 10c3-3-2-4 0-7"/>
+    <path fill="#ffce55" d="m51 8 1.5 4.5L57 14l-4.5 1.5L51 20l-1.5-4.5L45 14l4.5-1.5z"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">新同事上周帮我熟悉了系统。我想给他买份挺贵的礼物，但我们才认识十天，合适吗？</div><div class="response">
+先把这次帮忙具体说出来就够了。你们才认识十天，贵重礼物可能让他还得想怎么回礼。
+
+可以说“上周你带我过了一遍系统，今天我一个人就把单子处理完了，省了不少时间。谢谢你！”
+
+如果平时大家会顺手带饮料，下次一起买时可以问他想不想喝一杯。他说不用，就到这里。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>先确认有没有行动。尚未出手且当事人明确不需要，立刻停止筹划，不私下找第三人。已经擅自介入并造成影响，优先停止和补救。其余情况先说明谁希望获得什么帮助。</li><li>先找双方都自在的往来基准。只想主动联系，就从上次共同兴趣中选一个真实细节，按原有节奏偶尔分享，避免固定打卡。若是答谢，参考平时互助的范围或礼物金额。刚认识可以从一句具体感谢开始。</li><li>把候选动作放到对方的位置看一遍，检查是否要透露隐私、腾出时间、欠人情或接受公开关注。再问自己没有回礼能否接受，任一方负担过大就缩小范围。</li><li>只选一件在自己能力内的小事，写清能做什么、何时方便和如何谢绝。需要替对方办事、联系第三人或使用个人信息时，先得到明确同意。</li><li>对方愿意就照约定完成，没回应就暂缓，婉拒就收住。若只是表达谢意，发出后即可结束，无需再追问对方感不感动。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>讲义提醒频繁联系、抢着代办容易让对方有压力。没有收到请求时可以询问是否需要，不替当事人作决定。</li><li>课中有故意忽冷忽热和制造不安的建议。按真实时间、意愿与能力来安排，不借送礼换承诺，也不拿回应速度衡量人情。 私事涉及多方时，一个人的担忧不能替代当事人的委托。 已经收到具体问题且只想润色答复，转自然接话。</li><li>这套判断适用于可自由选择的日常善意。已有照护职责、明确约定或紧急求助时，先履行责任或处理眼前需要。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B10 第 1 页回顾多次直播连麦咨询。听众替朋友来问感情问题，讲者认为朋友未必愿意让别人介入，所以他大多没有代答。这是讲者自述的处理方式。讲者担忧友谊受损，讲义没有记录朋友后来是否发生矛盾。</p><ul><li>先区分自己想表达的好意和对方此刻真正需要的帮助。</li><li>课里把亲和力描述为在原有关系上多一点热情，因此要先找到双方平时都自在的相处方式。</li><li>同样一份礼物，在相识多年的朋友和刚认识的人之间，可能带来不同的回礼压力。</li><li>决定帮多少时还要看自己的余力，特别是没有回报时自己是否仍愿意做。</li><li>保留对方选择的机会，常常只需要把可提供的帮助说具体，等对方表示需要。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="刚认识的朋友帮我拍了一组照片，我想送个礼物答谢，怎么拿捏轻重才不让人有回礼压力？" aria-pressed="true">感谢礼物</button><button type="button" class="option" data-seed="同学说周末搬家，没找我帮忙。我有车，怎么问一句他需不需要搭把手？" aria-pressed="false">搬家帮忙</button><button type="button" class="option" data-seed="和刚认识的球友每周都聊得不错。我想平时也打个招呼，怎样联系比较自然，不会过于热情？" aria-pressed="false">联系球友</button></div>
+    <textarea aria-label="适度关心提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">刚认识的朋友帮我拍了一组照片，我想送个礼物答谢，怎么拿捏轻重才不让人有回礼压力？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>给出一个建议动作、选择这个分寸的依据、一句可以直接说的话，以及一个不再追加的停止条件。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s9">核对承诺 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s10">共情回应 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s9" class="view detail g2" data-name="核对承诺">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 09　/　核对承诺</div><h1>对方答应的事，能放心吗？</h1><p>把许诺和已经做过的事并排看，决定下一步可以放心交给对方什么。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-8 29 31)">
+      <rect x="9" y="9" width="39" height="48" rx="5" fill="#35aa8e"/>
+      <rect x="14" y="14" width="29" height="38" rx="2" fill="#fff"/>
+      <path fill="#c7efe0" d="M20 17V9h5a4 4 0 0 1 8 0h5v8z"/>
+      <path stroke="#35aa8e" stroke-width="2.7" d="m18 25 2 2 4-5m-6 13 2 2 4-5m-6 13 2 2 4-5"/>
+      <path d="M29 25h9m-9 10h8m-8 10h4"/>
+    </g>
+    <g transform="rotate(27 48 40)">
+      <path fill="#ffce55" d="M44 25q0-3 3-3h2q3 0 3 3v24l-4 8-4-8z"/>
+      <path fill="#c7efe0" d="M44 29v-4q0-3 3-3h2q3 0 3 3v4z"/>
+      <path d="M44 49h8m-5 5h2"/>
+    </g></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">朋友是热门播客主播，说有机会请我上节目。我该把下周三空出来吗？</div><div class="response">可以先保留原安排。他说过“有机会请你”，这说明提过邀请。你期待的是下周三录制，目前还没看到日期、时间或录制通知。可以问“我在排下周的时间，咱们有定录制日期吗？还没定的话，我就先照常安排啦。”等双方确认具体时段，再为这一段时间留空。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>写下用户要依赖对方完成的那件事和自己准备投入什么。若只知道对方很优秀，先问清具体事项，暂不评价这个人。</li><li>摘出对方原话，标清谁在什么条件下、何时、做什么。把用户自己的期待单列，没约定期限就不判逾期。</li><li>逐项对照同类行动，分为已完成、进行中、尚未见证据和约定未兑现。若计划有变，核对双方有没有重新约定。</li><li>问一句能补上关键缺口的话，例如“你说可以帮忙，是方便介绍联系人，还是已经替我约好时间了？”如果尚无答案，保留未知。</li><li>写出落空时自己能否承受时间和精力损失。能承受就选一个可撤回的小步骤，否则暂缓，并写清出现哪条新证据才重新考虑。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课提醒别把“画饼”当成眼下的回报。对方从未答应的事，也不能算一次失约。</li><li>课堂把消费和社会地位当线索，容易误伤。只用与本次约定有关的行动，不安排花钱、泄密或让人吃醋的测试。</li><li>若用户只想判断对方喜不喜欢自己，先说明可见证据的范围。重要合同、投资等专业判断也不能由人际印象代替。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B08 第 3 页用老板许诺日后带人一起赚钱作教学假设。讲者让听者回看，老板现在有没有提供过能实际使用的资源或机会。课堂由此给出核对方向，没有记载实际获利或失约的结果。B09 第 1 页又用信任伴侣与委托投资的区别，说明判断要针对具体事项。</p><ul><li>信任要落到一件具体的事上，一个人可以是好朋友，却未必适合替你做决定。</li><li>名气和热情很容易让人把自己希望发生的事，听成对方已经答应的事。</li><li>把原话、约定和实际行动并排看，才知道哪一段缺了证据。</li><li>履行过相似任务比无关的光环更有参考性，但一次小事办妥也不能担保更大的承诺。</li><li>越难撤回的投入，越需要先弄清关键条件。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="他说会负责同学聚会的场地，已经过了我们约好的订餐日。我怎么判断他办到哪了？" aria-pressed="true">聚会订餐</button><button type="button" class="option" data-seed="她对我很好，可每次说要帮我看作品都没下文。我这次还靠她吗？" aria-pressed="false">作品反馈</button><button type="button" class="option" data-seed="一位很有名的策展人说能带我参展，值得为这个机会停掉自己手里的活吗？" aria-pressed="false">参展机会</button></div>
+    <textarea aria-label="核对承诺提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">他说会负责同学聚会的场地，已经过了我们约好的订餐日。我怎么判断他办到哪了？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>交付一张含原话、我的期待、可核对行动、尚缺信息的对照表，再给一句核实问法和一条有条件的投入建议。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s8">适度关心 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s11">选择与拒绝 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s10" class="view detail g2" data-name="共情回应">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 10　/　共情回应</div><h1>朋友在诉苦，该先听还是给建议？</h1><p>听清对方当时有哪些选择，先回应处境，再决定要不要一起找办法。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 33 22)">
+      <path fill="#35aa8e" d="M33 37C27 32 16 26 16 17a9.2 9.2 0 0 1 17-5 9.2 9.2 0 0 1 17 5c0 9-11 15-17 20z"/>
+      <path d="M21 18q0-5 5-5" stroke="#fff" stroke-width="2.7"/>
+    </g>
+    <path fill="#c7efe0" d="m13 40 8-5q4-2 9 0l7 3q4 2 2 6l14-8q4-2 6 1 2 3-2 6L38 55q-3 2-9 0l-13-4z"/>
+    <path d="M39 44q-2 2-6 1l-6-2"/>
+    <path fill="#ffce55" d="M5 39l9-3 6 17-9 4z"/>
+    <path d="M13 51h.2M10 23l-6-1m8-5-5-4m45 15 5-2"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">朋友说她照顾家里人没去参加面试，越想越后悔。我想劝她赶紧再投几家。</div><div class="response">可以回“那天家里需要你，你也很看重那次面试。没能去面试，想起来挺可惜的吧。你想再跟我说说那天的事，还是想一起看看有没有补救的机会？”她还没说想找办法，先听她选。如果她想试试，可以一起写封简短邮件，问招聘方能否另约时间。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>先看对方是否还愿意聊。已经表示想安静就结束劝说，不再要求对方解释。若愿意继续，分别找出当时的处境、行动和影响，资料缺失的部分留空。</li><li>把“换成我一定会”改为“当时你一边要……一边又……”。只说有依据的难处，感受用可更正的语气表达。</li><li>若对方明确说只想说说，停在倾听。若已明确求办法，直接进入行动讨论。拿不准时问“你想我先听你说，还是一起想个办法？”</li><li>听的时候只跟进对方最在意的一个细节。给建议时挑一个对方能做到的小动作，同时说出可能影响谁，别替对方做决定。</li><li>如果听到矛盾的愿望，把两面都复述出来，等对方确认想先谈哪一面。若对方不想再聊，允许就此停下。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>讲者提醒，处处否定和一味附和都可能让人觉得没被理解。可以理解委屈，暂不判断另一方动机。</li><li>不把强调后果变成制造负罪感的工具。对方情绪激动时，别借机要求承诺或替他站队攻击别人。</li><li>一句沉默、一个表情或最后一句话都不足以确定心意。若自己正是造成伤害的一方，优先承担责任和补救。 对方表达需要空间，也是在告诉你想获得什么支持。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B11 第 4 页的咨询片段中，来访者列了一串不想继续交往的理由，最后又问还有没有机会挽回。讲者抓住结尾，推测他仍想继续。笔记没有记录本人确认或挽回结果。实际回应时可把两种心情都说出来，请对方纠正自己的理解。</p><ul><li>听人倾诉时，人很容易拿自己拥有的条件替别人答题。</li><li>课程把一件事分成当时的处境、采取的行为和后来的影响，三者能回答不同问题。</li><li>想被听懂的人，往往先想说清自己当时为什么为难。</li><li>想找出路的人，需要讨论接下来能改变的行动。</li><li>讨论后果时要核对实际影响，理解一个人的处境也容得下对做法有不同意见。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="室友说答辩没过，觉得对不起爸妈，还说先别给建议。我回什么好？" aria-pressed="true">室友受挫</button><button type="button" class="option" data-seed="同事抱怨被临时加活，最后问我明天该怎么跟主管谈。怎么回？" aria-pressed="false">同事求助</button><button type="button" class="option" data-seed="朋友一边骂前任一边又说想复合，我怎么听懂他到底想聊什么？" aria-pressed="false">朋友纠结</button></div>
+    <textarea aria-label="共情回应提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">室友说答辩没过，觉得对不起爸妈，还说先别给建议。我回什么好？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>先写一段可以直接回复的短话，再说明为什么此刻选择倾听、澄清或给建议，仅在对方愿意时附一个下一步。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s5">自然接话 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s8">适度关心 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s11" class="view detail g3" data-name="选择与拒绝">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 11　/　选择与拒绝</div><h1>不想答应，又怕伤感情，怎么说？</h1><p>弄清自己愿意做什么、愿意承担什么，再把拒绝说清楚，留住真实可行的选择。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(5 32 32)">
+      <rect x="28" y="5" width="8" height="52" rx="3" fill="#ffce55"/>
+      <path fill="#9579e7" d="M12 10h37l10 9-10 9H12z"/>
+      <path d="M23 19h21m-5-5 5 5-5 5" stroke="#fff" stroke-width="2.6"/>
+      <path fill="#e3dcfa" d="M52 32H15L5 41l10 9h37z"/>
+      <path d="M41 41H20m5-5-5 5 5 5"/>
+    </g>
+    <path d="M19 58q10-2 21 0M6 23l4 3M5 29h5"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">表姐想让我周六帮她搬一天家。我上午九点到十一点半能帮，下午约好了陪家人，就怕她嫌我不够意思。</div><div class="response">你愿意帮忙，能给的是上午。这样她可能还得另找下午的人手，早说便于她安排。可以发“姐，周六我能从早上九点帮到十一点半，下午已经约好了。要是上午正好缺人，我就过来。”如果她问能不能再多留一会儿，就说“我十一点半得走，下午你得另外找人啦。”</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>分别写下对方提出的请求、自己想保留的部分和不能接受的部分。对方的想法若属猜测，先标为不确定。</li><li>对比答应与拒绝各要承担的代价。拿掉“对方一定会理解”这个前提，检查自己能否承担失望、改期或错失机会。若涉及威胁，停止设计现场对抗的话术。</li><li>问自己“换个时间、价格或范围，我还愿意吗？”仍不愿意就直接谢绝。愿意才给一个自己能兑现的条件。若只缺关键信息，说清要确认什么、何时回复。</li><li>按双方平时说话的口吻写一到三句，先表明决定，再补必要信息。删掉虚构借口、含糊的‘下次一定’和自己其实不想提供的替代。</li><li>对方继续施压时，简短重复决定一次即可。若没有新的条件需要评估，就结束协商，无需再证明自己有资格拒绝。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课指出迂回拖延容易让对方继续期待。若已作了承诺又要改变，需及时说明变动和补救，不能假装从未答应。</li><li>不要假装拒绝以换取利益，也别以沉默让人恐慌。若需要时间考虑，就诚实说出原因和答复时间。</li><li>此处处理自己的选择。对方说不时，不替对方推断隐藏条件。存在权力压迫、报复风险时，优先考虑更安全的沟通渠道。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B13 第 1 页中，讲者自述初次约饭收到一家人均 2000 元的餐厅。他询问对方是否特别想吃这家，也说明价格超出自己的预算。据其回忆，两人后来换店吃饭，之后交往。这个故事展示了如何把愿意见面和接受餐标分开，无法证明拒绝本身会让关系变好。</p><ul><li>先分清我想要的结果和对方实际提出的需要，别替对方安排一份自以为合适的好意。</li><li>决定之前，把理想结局拿掉，看看自己能否接受另一种结果。</li><li>不想做这件事，与愿意做但现在的条件不合，适合用不同的答复。</li><li>前者只需说清决定，后者可以指出愿意接受的条件，让双方重新选择。</li><li>态度柔和并不削弱决定，最难兑现的是为了暂时免于尴尬而答应下来的事。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="朋友让我周末替他拍一整场婚礼，我完全不想接，又怕伤感情，怎么拒绝？" aria-pressed="true">婉拒帮忙</button><button type="button" class="option" data-seed="她提议去看演唱会，我很想去，可前排票超过预算。怎么说还能一起去？" aria-pressed="false">商量预算</button><button type="button" class="option" data-seed="爸妈希望我每周都回家，我想留几个周末给自己。怎么做决定再跟他们谈？" aria-pressed="false">家人期待</button></div>
+    <textarea aria-label="选择与拒绝提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">朋友让我周末替他拍一整场婚礼，我完全不想接，又怕伤感情，怎么拒绝？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>给出一句能说明取舍和代价的判断、一版可直接发送的答复，以及对方继续追问时的简短回应。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s9">核对承诺 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s12">越界修复 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article><article id="s12" class="view detail g3" data-name="越界修复">
+    <div class="breadcrumb"><a href="#scenes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>全部场景</a><button class="share" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 1-3 3a4.2 4.2 0 0 0 6 6l3-3m-4-10 3-3a4.2 4.2 0 0 1 6 6l-3 3"/></svg>复制场景链接</button></div>
+    <div class="title-area"><div><div class="eyebrow">场景 12　/　越界修复</div><h1>我让对方不舒服了，怎么补救？</h1><p>先停下可能让人不舒服的动作，核对影响，提出由自己落实的补救。</p></div><svg xmlns="http://www.w3.org/2000/svg" class="scene-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#172940" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-8 32 33)">
+      <path fill="#9579e7" d="M32 56C22 48 6 36 6 23a14 14 0 0 1 26-7 14 14 0 0 1 26 7c0 13-16 25-26 33z"/>
+      <path d="m32 16-5 8 7 4-5 10 7 4-4 14"/>
+      <path d="M12 23q0-7 7-8" stroke="#fff" stroke-width="2.8"/>
+      <g transform="rotate(-22 32 33)">
+        <rect x="15" y="27" width="34" height="12" rx="6" fill="#ffce55"/>
+        <rect x="26.5" y="27" width="11" height="12" rx="2" fill="#e3dcfa"/>
+        <path d="M21 31h.1m-.1 4h.1M43 31h.1m-.1 4h.1"/>
+      </g>
+    </g>
+    <path d="M49 44l5 4m-10 1 2 6M8 12 5 9"/></svg></div>
+    <div class="layout"><div class="lesson">
+    <section class="block"><h2>看看一段示范</h2><div class="said">我把聚会合照发到朋友圈，朋友说不想露脸，让我删掉。我怕越解释越糟。</div><div class="response">先删掉照片，检查自己还在哪些地方发过，确认处理完再回“对不起，我没先问你就发了合照。朋友圈那条我已经删了，以后发有你的照片前我会先问你。”如果有别的副本还没处理，说明进度，不承诺所有人都没保存。对方没再回就不用追问他消气没有。</div></section>
+    <section class="block steps"><h2>分五步练习</h2><ol><li>先停止已经造成影响的举动。身体接触遇到迟疑立刻停下。明确断联后不拦人、不换账号、不托人传话，不以道歉为由再接近，只处理无需联系就能完成的补救。</li><li>按具体场景写下自己做了什么、对方说了什么、能看见什么影响。分开事实和猜测，不能用沉默、玩笑、没有反抗或以前同意推断当下许可。</li><li>优先撤回自己能撤回的影响，例如移除擅自公开的内容。明确哪些已经完成、哪些还做不到，避免夸大补救结果。</li><li>若仍适合联系，用一句话承认具体行为并道歉，给出已做或将做的补救。影响不清且对方愿意谈时，再问一个必要问题。别索要原谅或要求对方安慰自己。</li><li>说清下一次怎么避免重演，把变化落实到一个具体动作。对方未回应或需要空间就停止追问。可以确定的是自己是否做了补救，关系能否恢复仍由双方决定。</li></ol></section>
+    <section class="block caution"><h2>留意这些边界</h2><ul><li>原课提醒不要把一次让步当作今后都可以照做。主动制造冲突、拖延回复来试探边界，或故意伤害对方逼其离开，都会增加影响。</li><li>及时停止与立即联络要分开。已被要求不联系时，不换号、不托人传话，也不以道歉为由登门。 若还没出手、只在考虑是否帮忙，尊重不需要帮助的答复即可。</li><li>不同意见不必然说明越界。若只有语气含糊的玩笑，可以澄清具体偏好。涉及身体接触时，没有明确、自愿、当下的同意就停止。</li></ul>
+    <details><summary>讲义里的案例与思路</summary><p>B14 第 4 页假设一方喝酒后整夜未归，触及伴侣在意的约定。讲者推测，继续回避说明可能加深疑虑，建议尽快回应。课堂没有给出当事人的实际反应。整理时将及时回应落实为承认失约、核实造成的影响和提出可执行的改进，也保留对方暂时不想交流的选择。</p><ul><li>课程从语气、穿着、金钱、时间和人际关系五个角度找出摩擦发生在哪里。</li><li>这些角度只是回想细节的提示，具体界限由当事人表达，隐私和身体接触同样重要。</li><li>短暂妥协可能只说明争执暂时结束，无法证明先前的不适消失了。</li><li>修复从停止造成影响的行为开始，还能纠正的部分由行为人自己处理。</li><li>承认影响、补救损失和是否继续来往是三个不同决定，最后一个需要双方都愿意。</li></ul><p class="muted">A、B 代表两组讲义，数字代表课次。示范根据课程内容改写。</p></details></section>
+    </div>
+    <aside><div class="block editor"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4"/></svg>换成自己的情况</h2>
+    <p>挑一个例子改写，复制到常用的 AI 助手里练习。</p><div class="options"><button type="button" class="option" data-seed="朋友说我总在聚会上拿她的口音开玩笑，昨天她直接说很难堪。我该怎么补救？" aria-pressed="true">玩笑过头</button><button type="button" class="option" data-seed="昨天我迟到四十分钟，害同伴错过开场。除了道歉还能做什么？" aria-pressed="false">迟到补救</button><button type="button" class="option" data-seed="我想牵手，她把手抽了回去。我现在该怎么做才不会给她压力？" aria-pressed="false">肢体界限</button></div>
+    <textarea aria-label="越界修复提问" rows="5" autocomplete="off" placeholder="写下发生了什么，以及你想解决的问题…">朋友说我总在聚会上拿她的口音开玩笑，昨天她直接说很难堪。我该怎么补救？</textarea>
+    <button type="button" class="primary whole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-1 1-1h11q1 0 1 1v11q0 1-1 1H9q-1 0-1-1ZM4 16H3V3h13v1"/></svg>复制方法和提问</button>
+    <div class="actions"><button class="plain" type="button">只复制提问</button><button type="button" class="reset">恢复示例</button></div>
+    <small>输入仅留在当前页面，刷新即清空。复制前请隐去真实姓名和联系方式。</small><span class="deliver" hidden>列出立刻停止的动作、能独立完成的补救和下次的具体改变，适合联系才附简短道歉，不宜联系则明确写出停止条件。</span></div>
+    <div class="also"><b>还可以练习</b><a href="#s10">共情回应 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#s11">选择与拒绝 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></aside>
+    </div></article>
+<section id="digest" class="reader view">
+<h1>一句话之外，先看两个人走到了哪一步</h1>
+<p class="reader-lead">手机里有一句“到时候再看吧”。你把它读了五遍，还是不知道该买两张票，还是干脆取消。要回答这个问题，其实不必先搞清楚对方究竟有多喜欢你。只要把刚才那番话重新看一遍，找找有没有一句明确说两个人都去，就够你决定眼前的事了。</p>
+<nav class="toc" aria-label="精读目录"><h2>精读目录</h2><ul><li><a href="#digest-1">一　开口之前，自己先做了什么判断</a></li><li><a href="#digest-2">二　一段聊天什么时候变了方向</a></li><li><a href="#digest-3">三　从聊天到见面，让每一步都可以回答</a></li><li><a href="#digest-4">四　有来有往，怎样知道拿捏得合不合适</a></li><li><a href="#digest-5">五　说清自己的范围，也听得见别人的拒绝</a></li><li><a href="#digest-6">最容易误用的四个地方</a></li><li><a href="#digest-7">这些讲义能支持什么</a></li><li><a href="#digest-8">三句话带走</a></li></ul></nav>
+<p>这套课里有许多类似时刻。一个人花了很大力气表达，另一个人接收到的却可能是当场做决定的压力。一个人以为谈得热闹就算关系有了进展，另一个人也许只是很喜欢聊电影。还有人反过来，明明有件小事可以问清楚，却因为担心自己的形象而迟迟开不了口。</p>
+<p>下面按一段来往可能经历的五个阶段来读。课号对应讲义，文中的新对话是练习示例。讲者的经验能提供观察角度，具体判断仍要回到眼前这两个人说过和做过的事。</p>
+<h2 id="digest-1" tabindex="-1">一　开口之前，自己先做了什么判断</h2>
+<h3>第一句话要完成多大的任务</h3>
+<p>刚走进读书会，发现别人已经三三两两聊起来了。你想加入，又担心插话会很突兀。此时脑子里往往已经演完了一整场失败的对话，包括自己的声音如何发抖，别人如何冷场，自己最后如何难堪地站着。人在门口，心里却已经承担了一整场交往的代价。</p>
+<p>A02 第 2–4 页用跑步说明这种落差。明知出门有益，换鞋前的一段犹豫仍可能把人留在家里。讲者把受阻的位置分成三个。第一种在开始之前，第二种在尝试后碰了壁，第三种是到了给自己定的期限还没看见想要的结果。三个人都说“我不行”，要练的动作却不同。</p>
+<p>还没开始的人可以先把开口和结束连起来练。等一轮话说完，问“刚才说的那本书，我只读过前半本，后面还值得追吗？”有人接话就听，没人回应就去拿书。此前碰过壁的人，可以把上次发生的事写完整。“我问了一句，对方没听清”与“没人愿意认识我”之间，还缺了许多证据。嫌自己进展慢的人，则可以把这周的目标定成参加一次活动，结束后记下一处比上次自在的地方。</p>
+<p>A01 第 1–3 页里，讲者出门前对着镜子观察自己的表情，到熟悉的场地借一个已有的交集开始聊天。他把轻松感归于信念。这里还可以看到几个容易被忽略的条件，场地熟、有人认识、第一句话有来由。把这些条件改好，有时比反复给自己打气更省劲。对方已经说明不想接触时，练习可以改为和朋友模拟，或自己录一段声音听听。</p>
+<a class="reader-link" href="#s1">练一次开口和收尾 →</a>
+<h3>一段介绍里，哪件事只能由你来讲</h3>
+<p>A06 第 2 页有个小插曲。别人问能不能送一程，回答的人没开车，怕因此显得条件差，便开始解释自己何时要买车、手上的钱如何安排。对方眼下最需要知道的是怎么回去，关于买车的长篇说明反倒挤掉了答案。</p>
+<p>介绍自己也会遇到这个问题。想让人知道自己认真、有趣、乐于助人，三句话就堆满了评价。B07 第 2–3 页建议从一件已经发生的事里讲能力。课上用的是从别人那里得到购房建议的例子。听完只知道当时有人帮过忙，仍不能断定讲述者随时都能动用这段人脉，更不能把后来的升值全算成他的判断力。</p>
+<p>换个普通的例子。参加跑团时，你可以说“我平时跑得不快，上个月带过一次新手组。那天怕大家掉队，就把路线改成绕湖小圈，跑完一圈就能歇。”这两句交代了一个选择，也给对方留下容易接的话头。前提是这件事确实发生过。只有“喜欢跑步”这一条材料时，先问最近一次跑得印象最深的经历，就能找到属于本人的细节。</p>
+<p>A07 第 2–3 页列举生活方式、情绪表达和个人方向。可以把它们当三组找素材的问题。最近常做什么？哪件事让你明显开心过？有什么事还想继续学？有一个答得具体就够用了。</p>
+<a class="reader-link" href="#s2">把抽象评价改成真实介绍 →</a>
+<h2 id="digest-2" tabindex="-1">二　一段聊天什么时候变了方向</h2>
+<h3>把一条消息放回前后几轮</h3>
+<p>B04 第 1–4 页把聊天分成动力、方向和操作。动力说的是双方为什么愿意聊下去。方向说的是各自希望这段交流通往哪里。操作才落到措辞、时机、节奏。B05 第 4 页又把观察范围拉长到一段对话。这两讲放在一起，适合拿来检查“我究竟哪句话说错了”。</p>
+<p>想象这样一段聊天。对方说“搬家拆箱子拆到半夜”。你问“住哪个区”，对方说“城北”。你问“租金多少”，对方回“还好”。看最后两个字，很难知道对方怎么想。往前看，最初对方主动带进来一段经历，你顺着它问了地点和费用，谈话从分享经历转到了个人资料。</p>
+<p>先把能看到的变化标出来。双方起初都在参与。你希望多了解对方，尚不清楚对方是否愿意聊住房开销。具体可以调整的第一处，是对“拆到半夜”的回应。下次可以说“收拾到这么晚，今天总算能歇一会儿了吧？”也许当时对方只是在忙，短回复并不能证明对方觉得你冒犯。回看时找得到一种更合适的说法，就能结束这次复盘。现在再追发三条解释，很可能让人多出一件要处理的事。</p>
+<a class="reader-link" href="#s3">回看第一处转折 →</a>
+<h3>想再发一条时，先删掉要对方证明的部分</h3>
+<p>A03 第 3–4 页写到从热络变冷后的几种惯性反应。有人加倍关心，有人用攻击挽回面子，也有人把过去所有的好重新讲一遍。三种做法都有可能把同一件任务交给收到消息的人，让他赶快给一个能使自己安心的答案。</p>
+<p>一个简单的做法是把草稿中的“是不是不在乎我”“你怎么又不理我”先删掉。看余下的字里，有没有一件双方本来就约过、现在需要决定的事。只剩一条晚安没被回复，就先做原本打算做的事。若约好一起看展、选场次的消息还没回，而预约确实快截止，情形就变了。</p>
+<p>“今晚八点截止预约。我七点半会订上午场。那之前没收到消息的话，我先订自己那张。”这句话的好处是交代了自己要做的决定。即使对方没有回复，也能照常收尾。上一条已经说清这些信息，就没有必要原样再发。若对方已说不要联系，不能再拿票务当借口试探。</p>
+<p>B13 第 4 页讲晚归后的一连串消息。需要对失约负责，和希望对方马上消气，可以同时存在。先把自己能做的补救做完。对方要安静时，尊重这个要求也属于补救的一部分。</p>
+<a class="reader-link" href="#s4">判断现在要不要补发 →</a>
+<h3>一次咖啡馆见面为什么讲了三遍</h3>
+<p>A09 第 2–4 页用同一个见面场景演示三种聊法。第一遍问职业、家乡、家庭，听者像在填表。第二遍一直开玩笑，气氛热闹，走出店却说不清对方喜欢做什么。第三遍把兴趣、反应和自己的看法穿插起来。讲者把了解彼此的信息叫“主食”，把轻松的来回叫“配菜”。</p>
+<p>最实用的地方在于能看出此刻缺了哪一半。对方说周末去爬山，前面已经问过和谁、几点、去了哪，这时可以停住问题，接一句“我光听五点起床这件事就佩服你了”。要是两人已经发了十几个山顶大雾的表情包，也可以从玩笑回到具体体验，“那么大的雾，后来有没有哪一刻让你觉得这趟值得？”</p>
+<p>深浅也要留给对方选。刚聊旅行，未必要立刻问对方过去最难受的经历。对方说“今天有点累，先睡了”，最自然的接话就是“好，早点休息，晚安”。会收尾，和会提问一样有用。</p>
+<a class="reader-link" href="#s5">写一句能聊也能停的回复 →</a>
+<h2 id="digest-3" tabindex="-1">三　从聊天到见面，让每一步都可以回答</h2>
+<h3>表达好感，先问一个问题</h3>
+<p>B06 第 2–3 页把轻松表达好感和一开口就要求确定关系放在一起比较。想想一张很难回复的邀请里塞进了多少事情。“最近一直很想你，这次你一定要出来，我想听听你到底把我当什么。”对方即使愿意见面，也得同时消化你的心情、确认安排、给出一段关系的定义。</p>
+<p>把几件事拆开。想说欣赏，可以说“跟你聊完那本书，我一路上还在想你说的那个结尾，挺喜欢和你聊天的”。想约会，就把这次希望见面的性质说清楚。“周六想单独约你喝杯咖啡，当作一次约会，你愿意吗？”说完等对方自己回答。喜欢一个人不要求同一天把关系命名。</p>
+<p>如果收到“最近有点忙”，你不需要判断这究竟是婉拒还是真的忙。共同安排还没有成立，这一点已经足够清楚。回一句“好，你先忙”，然后按自己的安排过周末。对方主动提出另一个时间，才有新的信息。B01 第 2 页里，那位专门去接机的学员已经等了很久，仍旧没能约成一顿饭。花过多少力气，改变不了另一个人对当下邀约的选择。</p>
+<a class="reader-link" href="#s6">写一条容易回答的邀请 →</a>
+<h3>转场有什么用，何时坐着不动更合适</h3>
+<p>在 A08 第 3 页，讲者提到看地图、问路和在不同地点走动。人坐在桌子两边时，话题需要不断由谁来发起。一起看一张街区地图，眼前便多了一个双方都能观察的东西。哪家店还在、哪条街走错过，这些细节都可能成为新的谈资。</p>
+<p>所以计划一场见面时，可以先找一件两个人即使不说话也愿意做的事。两个人都喜欢拍照，车站附近有一段有顶的走廊，就各自拍一个最喜欢的招牌。拍完看看对方选了什么。还有余力，再就近坐一会。总共只有一小时，给碰头和回程各留一点时间，就不要往里面再塞两家离得很远的店。</p>
+<p>如果有一个人腿伤，坐在原处挑照片、翻两本书，同样能让注意力从面对面回答问题转到一起看东西。实用的转场可以小到把菜单翻过来，谈一谈两个人刚才各自纠结了哪一道菜。判断这次变化有没有用，要看它是否给两个人增添了想做的事，有没有让人更累。</p>
+<p>原课把某次身体接触前后的差异归于换了场地。个人经历里有很多事情同时发生，很难把结果归给其中一个动作。更换地点只表示同意去那个地点。想结束时能不能顺利离开，比事先安排多少环节更值得关心。</p>
+<a class="reader-link" href="#s7">按时间、预算和体力安排见面 →</a>
+<h2 id="digest-4" tabindex="-1">四　有来有往，怎样知道拿捏得合不合适</h2>
+<h3>关心的分量由谁决定</h3>
+<p>A04 第 3–4 页的问题很具体。知道对方喜欢玫瑰，接下来就一定该送花吗？同样一束花，生日那天由相熟朋友私下送来，与刚见过一次的人突然送到办公室，收花的人要处理的事情可能差得很远。后一个场景里，还多了同事的目光和该怎样回礼的负担。</p>
+<p>B10 第 1 页里，讲者说连麦时有人替朋友问感情难题。他通常不接这种咨询，因为不知道那位朋友是否希望别人插手。把这点放到生活中，可以先说“你如果想找个人听听，我今晚有空”。当事人说不希望别人掺和，就不要去找他的伴侣问个明白。自己的担心是真实的，也可以自己先找个地方安顿。</p>
+<p>决定要不要帮忙，先看有没有当事人的请求。再看你们平时会为彼此做多大的事。最后问自己，即使对方没有回礼，这件事我还愿意做吗？如果心里已经算好“送完这个，他就应该来帮我”，干脆把真正的请求说出来。一个需要双方谈条件的安排，以礼物开场反而更难讲清楚。</p>
+<a class="reader-link" href="#s8">选一个合适的关心方式 →</a>
+<h3>把“我相信他”补成完整的一句话</h3>
+<p>B09 第 1 页用很亲近的人能不能受托处理财务来说明，喜欢、亲近与信得过有时候并不同步。你可以信任一位朋友愿意为你保守秘密，却还不知道他能不能按时处理一场四十人的聚会。把“我相信他”补成“我相信他能在周三前订好场地并确认桌数”，马上就知道该去查什么。</p>
+<p>B08 第 3 页的例子里，有人许诺将来会带着另一人发展。讲者让听众看眼前已有的具体机会。用在自己的处境里，可以分三行写。第一行抄对方原话。第二行写自己据此做了哪些计划。第三行列已经发生的行动。三行之间常有意想不到的空白。</p>
+<p>比如朋友说“有机会请你上我的播客”，你已经准备把下周三空出来。对方说了愿望，却没提哪天、录多久、谁发邀请。可以回“我正在排下周的事，咱们有确定录制时间吗？还没定的话我就先照常安排啦”。对方确实没定，就先照常安排。这一步保护自己的时间，也避免把一句善意随口话写成对方毁约的证据。</p>
+<a class="reader-link" href="#s9">核对承诺与实际行动 →</a>
+<h3>听到抱怨，先听清那个人当时有哪些选择</h3>
+<p>B11 第 4 页记录过一类咨询。一个人列出伴侣种种让自己失望的事，说自己也有别的选择。说到最后，却问还有没有机会挽回。讲者据此推断他想继续。我们能更谨慎一点，把前后的两种心情都说出来。“听起来你确实很委屈，也还有点舍不得。你想先讲讲最难受的那件事，还是一起想接下来怎么办？”</p>
+<p>这正好能用上同一课第 2 页的“成因、行为、后果”。一个朋友为了照顾家里人没去参加面试，现在很后悔。只看后果，最容易脱口而出的是“你怎么把这么好的机会放掉了”。把当时的处境放回来，就能看见他面前同时有两件重要的事。</p>
+<p>可以先说“那天家里需要你，面试你也很看重，错过了确实可惜”。等他表明需要，再决定是否一起给招聘方写封邮件。如果他说“我只想安静一会儿”，回答“好，你先休息”就够了。此时留给他的这段安静，本身就是一次准确的回应。</p>
+<p>理解处境也没有取消对行为的判断。有人因为被批评而在群里公开同事的私事，可以同时说“被当众批评确实难受”和“那条涉及隐私的消息先撤回来吧”。听懂受伤的地方，才更容易一起讨论下一步怎么做。</p>
+<a class="reader-link" href="#s10">决定先听还是给建议 →</a>
+<h2 id="digest-5" tabindex="-1">五　说清自己的范围，也听得见别人的拒绝</h2>
+<h3>如果条件换了，你还想不想做</h3>
+<p>B13 第 1 页有个很生动的亲历故事。讲者约一位新认识的人吃饭，对方发来一家人均两千元的日料店。他问起选店的原因，又说明这超过自己当时的预算。按他的回忆，最后两人换了餐厅，后来开始交往。这件事里最容易复制的部分，是他把“两个人见面”和“去这家店”拆开回答了。</p>
+<p>有人请你周末拍一场婚礼，你担心拍不好，又怕得罪朋友。先问自己，如果设备、时间和费用都合适，我还愿意承担整场婚礼的责任吗？如果仍然不愿意，回答“谢谢你信任我，婚礼全程跟拍我就不接了，早点说方便你找人”，比说“我看看那天忙不忙”更能帮朋友安排下一步。</p>
+<p>如果你愿意去，真正卡住的是要从早跟到晚，就说清能帮到哪一段。“上午接亲那一小时我能拍些花絮，仪式和晚宴需要另找人。”这给对方一个可以据此做计划的答案。信息还没齐时，也可以先说要知道哪些条件、自己何时能确定。</p>
+<p>B12 第 3–4 页还提供一个检查办法。把预想中最好的结局暂时拿掉，再做一次选择。如果朋友可能失望，你仍愿意说不吗？如果帮完以后得不到期待中的人情，你仍愿意帮吗？这两问能让自己看清真正能承担的范围。它们只用来澄清自己的决定，不能用来解释别人的拒绝，更不能默认对方开更高的价就会答应。</p>
+<a class="reader-link" href="#s11">分开处理意愿、条件和答复 →</a>
+<h3>真正能补救的部分，常常在道歉之前</h3>
+<p>B14 第 3 页把分寸放到几个日常细节里，语气、穿着、钱、时间和人际关系。讲者回忆自己穿破洞裤上班，领导打趣说很时尚，他听出了责备。这个故事有两层信息可以分开。领导说过什么，讲义有记录。领导是不是打算辞退他，只有讲者的猜测。换到新的团队里，一句“客户会面有没有着装要求？我想提前确认一下”通常就能解决实际问题。</p>
+<p>别人已经明确说了不舒服，就不必再花时间证明自己没有恶意。发了合照，有人要求去掉他的脸，先撤掉自己发的照片。确认能联系后，可以说“抱歉，发之前没先问你。刚才那条已经删了，以后我会先问过再发”。做不到的事不承诺，比如不能保证没有人保存过副本。</p>
+<p>B14 第 4 页强调及时处理。这里最需要分清的是，停止一个举动可以立即做，重新开始对话需要对方愿意。对方明确要求不要再联系时，删除自己控制的内容、停止转发、以后改变做法，都可以独立完成。另换账号请求原谅会把新的负担交给已经拒绝联络的人。涉及身体接触时，退开、停止与尊重对方都不需要等一句解释。</p>
+<a class="reader-link" href="#s12">处理越界后的第一步 →</a>
+<h2 id="digest-6" tabindex="-1">最容易误用的四个地方</h2>
+<p><strong>把注意力当成好感。</strong> 消息多了，也许只是对方在担忧、澄清或应付压力。B05 第 4 页自己也提到关注度的限度。如果一种做法唯一的优点是让对方开始不安，换成一次真实、可以拒绝的表达。</p>
+<p><strong>把主动帮忙当成已有约定。</strong> 对方只提了一句要搬家，你就替他找车，结果他还得费力取消。准备好一句询问就够了。没有得到确认时，先不排进对方的日程。</p>
+<p><strong>拿次数替代判断。</strong> 发过两条消息，不能推导出第三条一定合适。共同待办、实际截止时间和明确的联络意愿，比固定的次数更能决定下一步。</p>
+<p><strong>把暂时让步当成长久许可。</strong> 对方上次陪你续了场，今天仍可以早回。关系稳定也不会让彼此自动失去说不的权利。想再换个地方就问一次，听到“不去了”就把这次安排停在这里。</p>
+<a class="reader-link" href="#limits">七项原课主张的取舍与理由 →</a>
+<h2 id="digest-7" tabindex="-1">这些讲义能支持什么</h2>
+<p>原课面向男性读者，许多例子把女性的动机说得很确定。相同的短回复可能来自忙碌、不想聊、表达习惯或不知道如何回答。材料没有提供足以区分这些原因的证据。与其凭头像、收入、衣服或性别做性格判断，可以先把对方说过的话和自己推断的意思写成两行。</p>
+<p>另外，讲者的亲历、咨询者转述、课堂假设具有不同的证据分量。日料店确实换了，这是讲者回忆中的结果。说出预算一定更有吸引力，则超出了这个案例能说明的范围。这也解释了为什么这些练习把完成标准落在自己身上。清楚表达一次、给对方选择、依约做完能做的事，都可以观察和复盘。</p>
+<p>最有力的反问是，两个人可能完全理解对方，也都表达得很得体，最后仍然不想继续相处。这种结果可以来自真实差异。越早了解差异，双方越有机会把时间留给愿意做的事。</p>
+<h2 id="digest-8" tabindex="-1">三句话带走</h2>
+<ol><li>先找出自己能决定的那件小事，再想第一句话怎么说。</li><li>看清对方已经答应了什么，把还没确定的部分留给本人回答。</li><li>愿意就说清范围，不愿意可以直接拒绝。做错时，先处理自己能改变的后果。</li></ol>
+<a class="reader-link" href="#terms">读懂讲义里的 16 个术语 →</a>
+</section><section id="terms" class="reader view">
+<h1>术语速查</h1>
+<p class="reader-lead">从开口前的犹豫，到相处时的分寸，按场景读懂 16 个词。每个词都附有讲义出处和对应练习。</p>
+<div class="term-list">
+<div class="term-item"><small>A01 第 2 页</small><h2>限制性信念</h2><p>拿条件或经验的不足提前判定不能开始。“我没试过”有事实基础，“所以一定出丑”是预测。</p><p class="reader-tip"><strong>用法　</strong>练习只检验自己能否开口。</p><a class="reader-link" href="#s1">练习 · 开口练习 →</a></div>
+<div class="term-item"><small>A02 第 4 页</small><h2>心理成本</h2><p>做事前后感到的费力程度。与事情的客观难度可以不同。</p><p class="reader-tip"><strong>用法　</strong>缺经验时先练习，信息少就先澄清。</p><a class="reader-link" href="#s1">练习 · 开口练习 →</a></div>
+<div class="term-item"><small>A01 第 3 页</small><h2>超框架</h2><p>讲者以行为推断关系位置。一个行为可能有多种解释。</p><p class="reader-tip"><strong>用法　</strong>把推断当成待核实的问题。</p><a class="reader-link" href="#s3">练习 · 聊天复盘 →</a></div>
+<div class="term-item"><small>A05 第 3 页</small><h2>潜交流</h2><p>话语之外传出的信息。语气带来的感受未必等于说话人的动机。</p><p class="reader-tip"><strong>用法　</strong>询问听感，比规定站姿可靠。</p><a class="reader-link" href="#s3">练习 · 聊天复盘 →</a></div>
+<div class="term-item"><small>B07 第 2 页</small><h2>硬核价值</h2><p>本人实有的能力和能提供的帮助。认识某个人不等于能代他承诺。</p><p class="reader-tip"><strong>用法　</strong>把自己的贡献说具体。</p><a class="reader-link" href="#s2">练习 · 真实介绍 →</a></div>
+<div class="term-item"><small>B05 第 1 页</small><h2>动力、方向、技巧</h2><p>对方愿意聊的理由、关系方向和当下措辞。B04 也把技巧称为操作。</p><p class="reader-tip"><strong>用法　</strong>先看往返是否成立，再写下一句。</p><a class="reader-link" href="#s3">练习 · 聊天复盘 →</a></div>
+<div class="term-item"><small>A09 第 3 页</small><h2>主食与配菜</h2><p>互相了解与轻松回应交替。幽默可以换成真诚的反应。</p><p class="reader-tip"><strong>用法　</strong>缺哪一项就补哪一项。</p><a class="reader-link" href="#s5">练习 · 自然接话 →</a></div>
+<div class="term-item"><small>A08 第 3 页</small><h2>转场</h2><p>环境变化带来可分享的体验。移动距离和地点数目都不能衡量亲密。</p><p class="reader-tip"><strong>用法　</strong>为下一段活动留出选择。</p><a class="reader-link" href="#s7">练习 · 见面安排 →</a></div>
+<div class="term-item"><small>B05 第 4 页</small><h2>舒适与打破舒适</h2><p>已经聊得自在时，尝试改变原有的互动方式。原课也提到故意引起不安，该建议不采纳。</p><p class="reader-tip"><strong>用法　</strong>可选表达一个真实愿望，对方可拒绝。</p><a class="reader-link" href="#s6">练习 · 表达好感与邀约 →</a></div>
+<div class="term-item"><small>B08 第 2 页</small><h2>光环</h2><p>身份或印象使人放松对实际行为的核对。对一个人的欣赏无法替代履约记录。</p><p class="reader-tip"><strong>用法　</strong>把承诺和行动分列。</p><a class="reader-link" href="#s9">练习 · 核对承诺 →</a></div>
+<div class="term-item"><small>B09 第 1 页</small><h2>信任</h2><p>愿意把一件具体的事情托付给某个人。不同事情的信任可以不同。</p><p class="reader-tip"><strong>用法　</strong>只谈某一件事上的依据。</p><a class="reader-link" href="#s9">练习 · 核对承诺 →</a></div>
+<div class="term-item"><small>B10 第 1 页</small><h2>亲和力</h2><p>在已有的交往程度上适度主动。热情不要求替人处理私事。</p><p class="reader-tip"><strong>用法　</strong>把接触缩到一次可选的小行动。</p><a class="reader-link" href="#s8">练习 · 适度关心 →</a></div>
+<div class="term-item"><small>B11 第 1 页</small><h2>共情</h2><p>把对方能做的选择放回本人处境。认同感受可以同时保留不同判断。</p><p class="reader-tip"><strong>用法　</strong>先复述并允许对方纠正。</p><a class="reader-link" href="#s10">练习 · 共情回应 →</a></div>
+<div class="term-item"><small>B12 第 3 页</small><h2>自我框架</h2><p>在得失面前仍能作出自己的决定。语气强硬和能否承担后果相互独立。</p><p class="reader-tip"><strong>用法　</strong>先拿掉想当然的好结果再选。</p><a class="reader-link" href="#s11">练习 · 选择与拒绝 →</a></div>
+<div class="term-item"><small>B14 第 3 页</small><h2>分寸感</h2><p>从具体方面识别对方介意什么。反馈不能自动变成支配他人穿着交友的权利。</p><p class="reader-tip"><strong>用法　</strong>复述约定和影响，商量双方能接受的变动。</p><a class="reader-link" href="#s12">练习 · 越界修复 →</a></div>
+<div class="term-item"><small>B14 第 1 页</small><h2>边界与底线</h2><p>讲者区分日常相处尺度和可能破坏关系的红线。口头明确的边界本身有效。</p><p class="reader-tip"><strong>用法　</strong>听到不愿意就停止相应行为。</p><a class="reader-link" href="#s12">练习 · 越界修复 →</a></div>
+</div>
+</section><section id="limits" class="reader view">
+<h1>这七种做法，为什么不建议照搬？</h1>
+<p class="reader-lead">原课有些推断缺少依据，有些做法可能让对方感到压力。这里逐条说明问题，也给出能尊重双方意愿的替代做法。</p>
+<div class="limit-list">
+<div class="limit-item"><small>01　/　A07 第 1–3 页</small><h2>固定的三种魅力类型</h2><p>缺少独立情境对这个分类本身的检验。未给出一个人同时符合几类时的取舍。</p><p class="reader-tip"><strong>可以这样做　</strong>把生活体验、情绪表达、目标当成自我介绍的素材来源，不对人定型。</p><a class="reader-link" href="#s2">练习 · 真实介绍 →</a></div>
+<div class="limit-item"><small>02　/　A05 第 3–4 页、B11 第 3 页</small><h2>用姿势和穿着读心</h2><p>两讲分别推断地位和是否大方，无法互证。同样的姿势可以来自紧张、身体习惯或环境。</p><p class="reader-tip"><strong>可以这样做　</strong>只描述看见的行为，有必要时询问对方。</p><a class="reader-link" href="#s3">练习 · 聊天复盘 →</a></div>
+<div class="limit-item"><small>03　/　B05 第 3–4 页、B10 第 3 页、B11 第 2 页</small><h2>制造坏记忆换关注</h2><p>关注增加不能区分想靠近、害怕冲突还是承受压力。不能据此预测信任。</p><p class="reader-tip"><strong>可以这样做　</strong>让新的共同活动或真实意愿给对话带来变化。</p><a class="reader-link" href="#s6">练习 · 表达好感与邀约 →</a></div>
+<div class="limit-item"><small>04　/　B08 第 3–4 页</small><h2>服从性测试</h2><p>同一讲既反对考验又要求测试。一次帮忙无法推断长期可靠。</p><p class="reader-tip"><strong>可以这样做　</strong>只提出真实需要，看对方已承诺事项的落实情况。</p><a class="reader-link" href="#s9">练习 · 核对承诺 →</a></div>
+<div class="limit-item"><small>05　/　B13 第 3–4 页</small><h2>固定三次示好</h2><p>只有一组晚归情景支撑次数。对方可能希望暂时不联系，不能按固定次数发送。</p><p class="reader-tip"><strong>可以这样做　</strong>让双方约定和对方的明确反馈决定是否联系。</p><a class="reader-link" href="#s4">练习 · 冷回复处理 →</a></div>
+<div class="limit-item"><small>06　/　A08 第 3 页、A10 第 2–3 页、B06 第 4 页</small><h2>拒绝后换时机再试</h2><p>之前的拒绝无法预测后来会同意。原课自身也提醒不应强行继续。</p><p class="reader-tip"><strong>可以这样做　</strong>停止相关行为。接触需要当下、清楚、自愿的同意，不用沉默、僵住或过去的许可抵消拒绝。</p><a class="reader-link" href="#s12">练习 · 越界修复 →</a></div>
+<div class="limit-item"><small>07　/　B14 第 4 页</small><h2>故意越界迫使分手</h2><p>仅出现于结尾提问。无法预测对方如何回应，还会把作出决定的代价转嫁给别人。</p><p class="reader-tip"><strong>可以这样做　</strong>想结束关系时在安全的条件下清楚表达自己的决定，尊重后续联系界限。</p><a class="reader-link" href="#s11">练习 · 选择与拒绝 →</a></div>
+</div>
+</section>
+</main>
+<footer class="shell"><span>斌哥笔记　/　恋爱与日常社交</span><a href="#scenes">12 个场景</a><a href="#terms">16 个术语</a><a href="#limits">7 项辨析</a><button type="button" id="top"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg>回到顶部</button></footer>
+<div id="msg" role="status"></div>
+<dialog id="manual"><h3>请手动复制下方内容</h3><textarea aria-label="手动复制内容" readonly rows="8"></textarea><form method="dialog"><button class="primary">关闭</button></form></dialog>
+<script>const $=(selector,root=document)=>root.querySelector(selector);
+const all=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
+const input=$('#q'),tiles=all('.tile'),filters=all('.filters button'),notice=$('#msg');
+let scope='all',homeY=0,previous='',timeout;
+function filter(){
+  const terms=input.value.toLowerCase().trim().split(/\s+/);
+  let count=0;
+  for(const tile of tiles){
+    const bag=tile.textContent+tile.dataset.key;
+    tile.hidden=!((scope==='all'||tile.dataset.group===scope)&&terms.every(term=>bag.toLowerCase().includes(term)));
+    if(!tile.hidden) count++;
+  }
+  $('#empty').hidden=!!count;
+  $('#count').textContent='共 '+count+' 个场景';
+  $('#clear').hidden=!input.value;
+  $('kbd').hidden=!!input.value;
+  filters.forEach(btn=>btn.setAttribute('aria-pressed',String(scope===btn.dataset.scope)));
+}
+input.oninput=filter;
+$('#clear').onclick=()=>{input.value='';filter();input.focus()};
+$('#empty button').onclick=()=>{scope='all';$('#clear').click()};
+filters.forEach(btn=>btn.onclick=()=>{scope=btn.dataset.scope;filter()});
+input.onkeydown=e=>{
+  if(e.key==='Enter'&&!e.isComposing){const first=tiles.find(t=>!t.hidden);if(first)first.click()}
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.isComposing&&previous==='scenes'&&e.target!==input){e.preventDefault();input.focus()}
+});
+function display(){
+  const id=location.hash.slice(1);
+  const page=/^digest-[1-8]$/.test(id)?'digest':/^(s([1-9]|1[0-2])|digest|terms|limits)$/.test(id)?id:'scenes';
+  const current=document.getElementById(page);
+  if(previous==='scenes'&&page!=='scenes')homeY=window.scrollY;
+  all('.view').forEach(v=>v.classList.toggle('active',v===current));
+  const label=current.classList.contains('detail')?'scenes':page;
+  all('.tabs a').forEach(a=>a.hash==='#'+label?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.title=(page==='scenes'?'12 个沟通场景':(current.dataset.name||$('h1',current).textContent))+' · 斌哥笔记';
+  if(previous&&previous!==page){const heading=$('h1',current);heading.tabIndex=-1;heading.focus({preventScroll:true});heading.style.outline='none'}
+  if(page==='digest'&&id!==page){const section=document.getElementById(id);section.focus({preventScroll:true});section.scrollIntoView({block:'start'})}
+  else window.scrollTo(0,page==='scenes'&&previous?homeY:0);
+  previous=page;
+}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.addEventListener('hashchange',display);
+all('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  if(a.hash===location.hash){e.preventDefault();if(a.hash==='#scenes')homeY=0;display()}
+}));
+$('#top').onclick=()=>window.scrollTo(0,0);
+function toast(msg){
+  clearTimeout(timeout);notice.textContent=msg;notice.classList.add('on');
+  timeout=setTimeout(()=>{notice.classList.remove('on');notice.textContent=''},2300);
+}
+async function copy(text,msg){
+  try{await navigator.clipboard.writeText(text);toast(msg);return}catch{}
+  const box=document.createElement('textarea');
+  box.value=text;box.style.cssText='position:fixed;top:0;opacity:0';document.body.append(box);
+  box.select();
+  let copied=false;
+  try{copied=document.execCommand('copy')}catch{}
+  box.remove();
+  if(copied){toast(msg);return}
+  const modal=$('#manual'),manual=$('textarea',modal);
+  manual.value=text;modal.showModal();manual.select();
+  modal.onclose=()=>manual.value='';
+}
+all('.detail').forEach(page=>{
+  const field=$('textarea',page),opts=all('.option',page);
+  const drafts=opts.map(b=>b.dataset.seed);
+  let selected=0;
+  field.value=drafts[selected];
+  field.oninput=()=>drafts[selected]=field.value;
+  opts.forEach((btn,i)=>btn.onclick=()=>{
+    selected=i;opts.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+    field.value=drafts[i];
+  });
+  $('.reset',page).onclick=()=>{field.value=drafts[selected]=opts[selected].dataset.seed;toast('已恢复当前示例')};
+  const build=whole=>{
+    const text=field.value.trim();
+    if(!text){field.focus();toast('先写下想练习的情况');return}
+    const ask='请按「'+page.dataset.name+'」的方法帮我练习。\n\n我的情况\n'+text;
+    const list=selector=>all(selector,page).map((el,i)=>(i+1)+'. '+el.textContent).join('\n');
+    const method='\n\n练习步骤\n'+list('.steps li')+'\n\n请留意\n'+list('.caution > ul li')+'\n\n'+$('.deliver',page).textContent;
+    copy(whole?ask+method:ask,whole?'已复制方法和提问，可以粘贴给 AI 助手':'已复制提问');
+  };
+  $('.plain',page).onclick=()=>build(false);$('.whole',page).onclick=()=>build(true);
+  const share=$('.share',page);
+  if(location.protocol==='file:')share.hidden=true;
+  share.onclick=()=>copy(location.origin+location.pathname+'#'+page.id,'场景链接已复制，不包含你的输入');
+});
+filter();display();
+</script>
+</body></html>
